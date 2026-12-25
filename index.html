@@ -1,0 +1,1059 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Khush Pachghare, full-stack developer</title>
+<meta name="description" content="Khush Pachghare is a full-stack developer who builds web applications with C#, .NET, Angular and SQL Server.">
+<script>document.documentElement.className='js'</script>
+<meta name="theme-color" content="#DDEFFC">
+<link rel="canonical" href="https://khushnp.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://khushnp.github.io/">
+<meta property="og:image" content="https://khushnp.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khush Pachghare, smiling, next to the words: I build web applications, end to end.">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Khush Pachghare, full-stack developer">
+<meta property="og:description" content="Khush Pachghare is a full-stack developer who builds web applications with C#, .NET, Angular and SQL Server.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='19 41 58 44' fill='none' stroke='%2317203D' stroke-width='3'><path d='M62 61h4a6 6 0 0 1 0 12h-6'/><path d='M32 57h32v5c0 9-6 15-16 15s-16-6-16-15z' fill='%23fff'/><ellipse cx='48' cy='57' rx='16' ry='4' fill='%232A160C'/><path d='M22 80h52' stroke-width='5' stroke-linecap='round'/></svg>">
+<style>
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono.woff2) format("woff2");font-weight:400 600;font-display:swap}
+:root{--sky:#DDEFFC;--disc:#ABD6F7;--tint:#EEF7FE;--ink:#17203D;--soft:#4A5675;--line:#D9E3EE;--go:#2B4BF2;--sun:#FFC24B;--yes:#0E7A45;--no:#C2261D;--steam:#6FA6D0;--gutter:clamp(18px,4.5vw,72px);--ease:cubic-bezier(.2,.9,.25,1);--sans:"Schibsted Grotesk",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:400 17px/1.55 var(--sans);color:var(--ink);background:#fff;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+:focus-visible{outline:3px solid var(--go);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:1320px;margin-inline:auto}
+@media (min-width:1700px){.wrap{max-width:1440px}}
+html:not(.js) .live{display:none!important}
+.skip{position:absolute;left:12px;top:-60px;z-index:20;background:#fff;padding:10px 16px;border-radius:10px}.skip:focus{top:10px}
+h2{font-weight:800;font-size:clamp(34px,4.3vw,64px);line-height:1.02;letter-spacing:-.04em;text-wrap:balance}
+h3{font-weight:800;font-size:clamp(25px,2.3vw,34px);line-height:1.1;letter-spacing:-.028em}
+.lead{font-size:clamp(17px,1.4vw,21px);max-width:38em;margin-top:18px;text-wrap:pretty}
+section.sec{padding:clamp(76px,9vw,136px) var(--gutter);overflow:clip}
+.sky{background:var(--sky)}.tint{background:var(--tint)}
+:is(.deck,.hours) :focus-visible{outline-color:#8DB8FF}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:12px;font:700 16px/1 var(--sans);text-decoration:none;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:#fff;transition:transform .18s var(--ease)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.small{min-height:44px;padding:0 16px;font-size:15px;border-radius:10px}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(1px)}
+.btn[aria-disabled=true]{opacity:.55;cursor:default;transform:none}.link[aria-disabled=true]{opacity:.6}
+.link{border:0;background:none;padding:6px 0;min-height:32px;font:600 15px/1.35 var(--sans);color:var(--go);text-decoration:underline;text-underline-offset:4px;cursor:pointer;text-align:left}
+
+/* Header */
+.bar{position:sticky;top:0;z-index:10;padding:0 var(--gutter);background:var(--sky)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:66px}
+.name{font-weight:800;font-size:21px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.name span{font-weight:500;letter-spacing:-.005em;font-size:16px;margin-left:10px}
+.bar nav{display:flex;gap:clamp(16px,2vw,30px);font-weight:600;font-size:16px}
+.bar nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;text-decoration:none}
+.bar nav a:hover{text-decoration:underline}
+.menu{display:none}html:not(.js):has(.menu[open]){scroll-padding-top:408px}
+.bar nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--go);text-decoration-thickness:3px;text-underline-offset:8px}
+
+/* First screen */
+.first{background:var(--sky);padding:0 var(--gutter) 26px;min-height:calc(100svh - 66px);display:flex;flex-direction:column;overflow:clip}
+.top{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);gap:24px;flex:1 0 auto;align-items:end}
+.say{align-self:center;padding:1vh 0 18px}
+h1{font-weight:800;font-size:clamp(42px,min(5.3vw,8.8vh),84px);line-height:.98;letter-spacing:-.045em}
+h1 span{display:block;overflow:hidden;padding-bottom:.12em;margin-bottom:-.12em}
+h1 i{display:block;font-style:normal;animation:up .8s var(--ease) both}
+h1 span:nth-child(2) i{animation-delay:.09s}h1 span:nth-child(3) i{animation-delay:.18s}
+.say p{max-width:34em;margin-top:14px;font-size:clamp(17px,1.35vw,20px);line-height:1.5;text-wrap:pretty}.say p+p{margin-top:8px;font-weight:600}
+.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:20px}.act .link{display:inline-flex;align-items:center;min-height:44px;margin-left:8px}
+.desk{position:relative;height:clamp(290px,47vh,580px)}
+.behind{position:absolute;inset:0 -40px;overflow:hidden}
+.behind::before{content:"";position:absolute;left:calc(40px + 2vh);bottom:-8vh;width:48vh;height:48vh;max-width:590px;max-height:590px;border-radius:50%;background:var(--disc);animation:sun .9s .1s var(--ease) both}
+.behind img{position:absolute;bottom:-3px;left:40px;height:100%;width:auto;max-width:none;animation:popup 1s .35s var(--ease) both;transform-origin:50% 100%}
+.cups{position:absolute;right:0;bottom:-2px;display:flex;align-items:flex-end;gap:8px;pointer-events:none}
+.cup{width:clamp(58px,9vh,96px);height:auto;display:block;overflow:visible}
+.cup.new{animation:drop .7s cubic-bezier(.3,1.5,.5,1) both}
+.steam{stroke:var(--steam);animation:steam 2.6s ease-in-out infinite}.steam.b{animation-delay:-1.3s}
+.app{position:relative;z-index:2;background:#fff;border-radius:16px;box-shadow:0 2px 0 rgba(23,32,61,.12),0 30px 60px -28px rgba(18,52,104,.5);display:grid;grid-template-columns:.92fr 1.2fr .88fr;animation:window .8s var(--ease) both}
+.pane{padding:16px 22px 18px;min-width:0}
+.pane+.pane{border-left:1px solid var(--line)}
+.pane h2{font-size:15px;line-height:1.5;font-weight:700;letter-spacing:-.005em;margin-bottom:10px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.pane h2 small{font-size:13.5px;font-weight:500;color:var(--soft)}
+.api{background:var(--ink);color:#EAF0FB}.pane.api+.pane{border-left:0}.api h2 small{color:#AEBBD8}
+fieldset{border:0;padding:0}
+legend,.hide{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.drink{position:relative;display:flex;align-items:center;gap:12px;padding:7px 12px;border:1.5px solid var(--line);border-radius:11px;cursor:pointer;font-weight:600}
+.drink+.drink{margin-top:7px}
+.drink input{appearance:none;margin:0;width:18px;height:18px;border:2px solid #7C89A8;border-radius:50%;flex:none}
+.drink input:checked{border-color:var(--ink);border-width:6px}
+.drink:has(input:checked){border-color:var(--ink);background:var(--tint)}
+.drink:has(input:focus-visible){outline:3px solid var(--go);outline-offset:2px}.drink input:focus-visible{outline:0}
+.drink em{margin-left:auto;font-style:normal;font-weight:500;font-size:14px;color:var(--soft)}
+.row{display:flex;gap:10px;margin-top:10px}
+.qty{display:flex;align-items:center;border:1.5px solid var(--line);border-radius:11px}
+.qty button{width:44px;height:45px;border:0;background:none;font-family:inherit;font-weight:600;font-size:23px;line-height:1;color:var(--ink);cursor:pointer}
+.qty output{min-width:22px;text-align:center;font-weight:700}
+.order{flex:1;min-height:48px;background:var(--go);border-color:var(--go)}
+.status{margin-top:9px;font-size:15px;line-height:1.4;min-height:2.8em;font-weight:500}.status.no{color:var(--no)}
+pre{font:400 clamp(10.5px,.88vw,13px)/1.42 var(--mono);overflow-x:auto;margin:0 -10px;scrollbar-width:thin}
+pre b{font-weight:400;display:block;padding:0 10px;border-radius:5px;white-space:pre;width:max-content;min-width:100%}
+pre u{text-decoration:none;color:#FFC96A}pre s{text-decoration:none;color:#9FDCC0}pre q{quotes:none;color:#AEBBD8}
+pre b.on{background:var(--sun);color:var(--ink)}pre b.bad{background:#FF9A8E;color:var(--ink)}
+pre b:is(.on,.bad) :is(u,s,q){color:inherit}
+table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;font-variant-numeric:tabular-nums}
+caption{text-align:left;font-weight:600;font-size:14px;color:var(--soft);padding-bottom:2px}
+th,td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);font-weight:500}
+th{color:var(--soft);font-size:13.5px}
+td:last-child,th:last-child{text-align:right}
+table+table{margin-top:11px}
+tr.gap td{border-color:transparent}
+tr.read td{background:#FFF0CC}tr.wrote td{animation:wrote 1.8s ease-out both}tr.rival td{animation:rival 2.6s ease-out both}
+.note{font-size:14px;margin-top:11px;font-weight:500;color:var(--soft)}
+.ticket{position:absolute;left:0;top:0;z-index:5;padding:6px 11px;border-radius:9px;background:var(--go);color:#fff;font:600 13px/1 var(--mono);box-shadow:0 8px 18px -6px rgba(20,30,120,.6);opacity:0;pointer-events:none;white-space:nowrap}
+.ticket.ok{background:var(--yes)}.ticket.no{background:var(--no)}
+
+/* Work */
+.proj{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(28px,4.5vw,72px);align-items:start;margin-top:clamp(48px,6vw,88px)}
+.proj .tell{padding-top:clamp(0px,5vw,72px)}
+.proj.flip{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr)}.proj.flip .stage{order:2}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,4vw,60px);margin-top:clamp(48px,6vw,88px)}
+.pair{row-gap:26px}.pair article{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+.pair .stage{min-height:360px}
+.tell h3{text-wrap:balance}
+.tell p{margin-top:14px;max-width:34em;text-wrap:pretty}
+.tell .tech{font-weight:600;font-size:16px;color:var(--soft)}
+.stage{position:relative;border-radius:22px;padding:clamp(20px,3vw,44px);min-height:440px;display:grid;align-items:center;overflow:hidden}
+.stage .foot{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+
+.story{margin-top:12px}
+.story summary{display:inline-block;line-height:44px;list-style:none;font-weight:600;font-size:16px;color:var(--go);text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.story summary::-webkit-details-marker{display:none}
+.story summary::after{content:"+";display:inline-block;margin-left:8px;font-weight:700;font-size:19px;line-height:1}.story[open] summary::after{content:"−"}
+.story dl{display:grid;gap:14px;margin-top:8px;padding-top:18px;border-top:1.5px solid var(--line);animation:fade .3s ease-out both}
+.story dt{font-weight:700}.story dd{max-width:36em;margin-top:2px;text-wrap:pretty}
+.story.wide dl{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px clamp(24px,3.4vw,54px)}
+
+/* Sales check */
+.fix{background:var(--sky)}
+.sheet{width:100%;padding:clamp(14px,1.9vw,26px);border-radius:16px;background:#fff;box-shadow:0 2px 0 rgba(23,32,61,.12),0 26px 44px -26px rgba(18,52,104,.6)}
+.track{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:14px}
+.track i{height:5px;border-radius:3px;background:var(--go);transition:background .3s}
+[data-step=find] .track i+i,[data-step=cause] .track i+i+i{background:var(--line)}[data-step=done] .track i{background:var(--yes)}
+.hint{min-height:calc(var(--rows,4)*1.42em + 28px);align-content:center;padding:14px 20px;border-radius:12px;background:var(--tint);font-weight:500;font-size:20px;line-height:1.42;text-wrap:balance}
+.hint strong{display:block;color:var(--go)}.hint .yes{color:var(--yes)}
+.cols,.ln{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.9fr) minmax(0,1fr);gap:0 12px;align-items:center;text-align:right}
+.cols{padding:16px 18px 7px;font-weight:600;font-size:14.5px;line-height:1.3;color:var(--soft)}.cols span:first-child,.ln b{text-align:left}
+#fix-rows{list-style:none;padding:0;display:grid;gap:10px}
+.ln{position:relative;width:100%;min-height:54px;padding:5px 16px;border:2px solid var(--tint);border-radius:12px;background:var(--tint);color:var(--ink);font:500 18px/1.25 var(--sans)}
+.ln b{font-weight:700;text-wrap:balance}.ln.ok b{white-space:nowrap}.ln.one{grid-template-columns:minmax(0,1fr)}
+button.ln{border-color:var(--disc);background:#fff;box-shadow:0 3px 0 var(--disc);cursor:pointer;transition:border-color .18s,box-shadow .18s,transform .18s var(--ease)}
+button.ln:active{transform:translateY(2px);box-shadow:0 1px 0 var(--disc)}
+@media (hover:hover){button.ln:hover{border-color:var(--go);box-shadow:0 3px 0 var(--go);transform:translateY(-1px)}}
+.ln.look{border-color:var(--sun);background:var(--sun)}
+.ln.ok b::before{content:"";display:inline-block;width:7px;height:13px;margin:0 13px 1px 4px;border:solid var(--yes);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.sheet .foot{flex-wrap:nowrap;min-height:44px;margin-top:14px;justify-content:space-between;font-size:14.5px;line-height:1.35;font-weight:500;color:var(--soft)}#fix-go[hidden]{display:none}
+
+/* Shift planner */
+.plan{margin-top:clamp(40px,5vw,70px)}
+.planhead{display:grid;grid-template:"name text" auto "tech text" 1fr/minmax(0,1fr) minmax(0,1.35fr);column-gap:clamp(28px,4.5vw,72px);margin-bottom:clamp(22px,2.6vw,38px)}
+.planhead h3{grid-area:name;font-size:clamp(31px,3.7vw,54px);line-height:1;letter-spacing:-.036em}
+.planhead div{grid-area:text}.planhead div p:first-child{margin-top:4px}.planhead .tech{grid-area:tech}
+.deck{background:var(--ink);color:#fff;min-height:0;grid-template:"rota picks" auto "rota say" 1fr "rota mgr" auto "sample sample" auto/minmax(0,1fr) clamp(290px,24vw,340px);gap:14px 28px;align-items:start}
+html:not(.js) .deck{grid-template:"rota" "sample"/minmax(0,1fr)}
+.picks{grid-area:picks;display:flex;flex-wrap:wrap;gap:10px}
+.picks .btn{flex:1 1 auto;background:transparent;border-color:#6D7AA2;border-width:1.5px;padding:0 14px}.picks .btn:hover{border-color:#fff}
+.verdict{grid-area:say;align-self:stretch;align-content:center;padding:14px 20px;border-radius:16px;background:#222D54;font-weight:500;font-size:21px;line-height:1.42;text-wrap:balance}.verdict:has(.no){font-size:18.5px}
+.verdict strong{display:block;color:var(--sun)}.verdict .no{color:#FF9A8E}.verdict .yes{color:#8FE0B4}
+.verdict span{display:block;margin-top:9px;font-size:16px;color:#D5DEF2}
+.rota-card{grid-area:rota;align-self:stretch;background:#fff;color:var(--ink);border-radius:16px;padding:10px 20px 18px 24px}
+.rota-card :focus-visible{outline-color:var(--go);border-radius:12px}
+.rota{table-layout:fixed;line-height:1.2;font-variant-numeric:normal}
+.rota :is(th,td){position:relative;border:0;padding:4px;text-align:center}
+.rota thead th{padding:8px 4px;font-weight:600;font-size:15px}
+.rota th:first-child{width:92px;padding-left:0;text-align:left}.rota tbody th{color:var(--ink);font-weight:700;font-size:18px;letter-spacing:-.01em}
+.sh,.rota td>.none,.rota .cant>.why{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;width:100%;height:94px;border-radius:12px}
+.rota td:not(.cant)::before{content:"";position:absolute;inset:4px;border-radius:12px;background:var(--tint)}
+.sh{position:relative;border:0;padding:0;font-family:inherit;color:var(--ink);transition:transform .2s var(--ease),box-shadow .2s,opacity .2s}
+.sh b{font-weight:800;font-size:19px;line-height:1;letter-spacing:-.015em}.sh small{font-weight:500;font-size:13px;line-height:1}
+.sh.e{background:var(--disc)}.sh.l{background:var(--sun)}button.sh{cursor:pointer}
+.rota .cant>.why{background:repeating-linear-gradient(-45deg,#fff 0 6px,#E3ECF6 6px 8px);font-size:13px;font-weight:500;color:var(--soft)}
+.sh[aria-pressed=true]{transform:translateY(-4px);box-shadow:0 0 0 3px var(--ink),0 14px 18px -8px rgba(23,32,61,.6)}
+.sh[aria-disabled=true]{cursor:default}.locked .sh:not(.trade){opacity:.4}
+.sh.trade::after{content:"";position:absolute;inset:0;border:2.5px dashed var(--ink);border-radius:inherit}
+.sh.landing{opacity:0!important;transition:none}
+.sh.flying{position:absolute;z-index:4;pointer-events:none;box-shadow:0 18px 26px -10px rgba(23,32,61,.65)}
+.clash>.sh{box-shadow:0 0 0 3px var(--no)}.clash>.sh::after{display:none}
+.refused{position:absolute;inset:4px;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;border:2.5px dashed var(--no);border-radius:12px;background:#FFF1EE;color:var(--no)}
+.refused b{font-weight:800;font-size:19px;line-height:1}.refused small{font-weight:600;font-size:13px;line-height:1}
+.pill{position:absolute;z-index:3;right:0;top:2px;transform:translate(50%,-50%);padding:6px 10px;border-radius:20px;background:var(--no);color:#fff;font:700 13px/1 var(--sans);white-space:nowrap;animation:fade .3s .45s ease-out both}
+.short,.key{display:none}
+.key{margin:8px 4px 0;font-size:13.5px;line-height:1.4;color:var(--soft)}
+.mgr{grid-area:mgr;display:flex;flex-direction:column;justify-content:center;gap:16px;min-height:88px;padding:16px 20px;border:2px dashed #4A5A8A;border-radius:16px;font-size:16px;line-height:1.4;color:#AEBBD8;scroll-margin-bottom:14px}
+.mgr p{text-wrap:balance}
+.mgr.due{background:#fff;border:2px solid #fff;color:var(--ink);font-size:18px;font-weight:500;animation:arrive .45s var(--ease) both}
+.mgr .foot{display:flex;gap:10px}.mgr .foot[hidden]{display:none}.mgr .btn{flex:1}.mgr #approve{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.mgr :focus-visible{outline-color:var(--go)}
+.sample{grid-area:sample;font-size:14.5px;color:#AEBBD8}
+
+.inv{background:var(--disc);grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;gap:20px clamp(16px,2.4vw,34px)}
+.paper{position:relative;background:#fff;padding:22px 20px;box-shadow:0 18px 34px -20px rgba(18,52,104,.7);transform:rotate(-1.6deg);font-size:14.5px;overflow:hidden}
+.paper strong{font-size:18px;letter-spacing:-.01em;display:block}
+.paper dl,.rec dl{display:grid;grid-template-columns:1fr auto;gap:7px 14px;margin-top:14px}
+.paper dd{text-align:right;font-variant-numeric:tabular-nums}
+.paper .tot{font-weight:800;border-top:2px solid var(--ink);padding-top:7px}
+.scan{position:absolute;left:0;right:0;top:0;height:46px;background:linear-gradient(to bottom,rgba(43,75,242,0),rgba(43,75,242,.24));border-bottom:2px solid var(--go);opacity:0}
+.rec{background:var(--ink);color:#fff;border-radius:14px;padding:20px;font-size:15px}
+.rec dl{margin-top:10px}
+.rec strong{font-size:15px}
+.rec dt{color:#AEBBD8}.rec dd{font:600 14px/1.65 var(--mono);text-align:right;min-width:90px;border-radius:5px;padding:0 5px}
+.rec dd.blank{background:#2B3658;color:transparent}
+.inv .foot{grid-column:1/-1}
+.fly{position:absolute;left:0;top:0;z-index:4;font:600 14px/1 var(--mono);background:var(--sun);color:var(--ink);padding:6px 9px;border-radius:7px;pointer-events:none;white-space:nowrap;opacity:0}
+
+.bat{background:var(--sun)}
+.win{background:var(--ink);color:#fff;border-radius:14px;overflow:hidden;box-shadow:0 26px 44px -26px rgba(80,48,0,.85)}
+.win header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 18px;border-bottom:1px solid #333E61}
+.win header button{border:1.5px solid #6D7AA2;background:none;color:#fff;border-radius:9px;min-height:44px;padding:0 14px;font:600 14.5px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.lane{display:grid;grid-template-columns:86px 1fr;gap:6px 16px;align-items:center;padding:16px 18px}
+.lane+.lane{border-top:1px solid #333E61}
+.lane strong{font-size:16px}
+.lane .bar2{grid-column:2;height:6px;border-radius:3px;background:#333E61;overflow:hidden}
+.lane .bar2 i{display:block;height:100%;background:#8DB8FF;border-radius:3px;transform-origin:0 50%}
+.lane .bar2 i.p{width:72%}.lane .bar2 i.t{width:46%}
+.ask{background:#263257}.ask .foot{grid-column:2}
+.ask button{min-height:44px;padding:0 18px;border-radius:9px;border:0;font:700 15px/1 var(--sans);cursor:pointer;background:var(--sun);color:var(--ink)}
+.ask button.n{background:none;color:#fff;box-shadow:inset 0 0 0 1.5px #8A97BE}
+.ask button[aria-disabled=true]{opacity:.4;cursor:default}
+
+.sys{background:var(--sky)}.sys svg,.yt svg{width:100%;height:auto;display:block;overflow:visible}
+.sys text,.yt text{font:600 14px var(--sans);fill:var(--ink)}
+.yt{background:var(--tint);border:1.5px solid var(--line)}
+.yt .plot{stroke-dasharray:1;stroke-dashoffset:0}
+.play .plot{animation:plot 2s ease-out both}
+.units{margin-top:18px;font-size:15px;font-weight:600}.units div{height:10px;border-radius:5px;background:var(--disc);margin-top:7px;overflow:hidden}.units i{display:block;width:70%;height:100%;background:var(--go);transform-origin:0 50%}
+.play .units i,.play .bar2 i{animation:grow 1.6s ease-out both}
+.wait .plot{stroke-dashoffset:1}.wait .units i,.wait .bar2 i{transform:scaleX(0)}
+
+/* Layers */
+.layers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,90px);margin-top:clamp(28px,4vw,56px);align-items:start}
+.tower{position:sticky;top:90px;height:min(600px,calc(100vh - 110px));display:grid;place-items:center}
+.iso{position:relative;width:clamp(210px,21vw,300px);aspect-ratio:1;transform-style:preserve-3d;transform:translate(var(--x,-26%),60px) rotateX(57deg) rotateZ(-45deg)}
+.slab{position:absolute;inset:0;border-radius:20px;background:#fff;border:2.5px solid var(--ink);display:grid;place-items:center;transform:translateZ(calc((5 - var(--n)) * var(--gap,52px)));transition:transform .5s var(--ease),background .25s,color .25s;box-shadow:-7px 7px 0 -1px var(--disc)}
+.slab svg{width:62%;height:62%;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.slab.on{background:var(--go);color:#fff;transform:translateZ(calc((5 - var(--n)) * var(--gap,52px))) translate(var(--out,50%),var(--out,50%))}
+.floor{list-style:none;padding:0}
+.floor li{padding:22px 0 22px 24px;border-top:1.5px solid #BFD6EA;position:relative}
+.floor li::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:5px;border-radius:3px;background:var(--go);transform:scaleY(0);transform-origin:50% 0;transition:transform .35s var(--ease)}
+.js .floor li.on::before{transform:none}
+.floor p{margin-top:8px;max-width:36em;text-wrap:pretty}
+.floor .tech{font-weight:600;color:var(--soft);font-size:16px}
+
+/* AI team */
+.team{background:var(--ink);color:#fff}
+.team .lead{color:#D5DEF2}
+.flow{list-style:none;padding:0;position:relative;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:18px;margin-top:clamp(56px,6vw,84px)}
+.flow::before{content:"";position:absolute;left:11px;right:calc(12.5% - 27px);top:11px;height:2px;background:#42507A}
+.flow li{position:relative;padding-top:42px;font-size:15.5px;line-height:1.45;color:#D5DEF2}
+.flow li::before{content:"";position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:var(--ink);border:2.5px solid #7F8DB8;transition:background .25s,border-color .25s}
+.flow li.lit::before{background:#8DB8FF;border-color:#8DB8FF}
+.flow li.me::before{border-radius:6px;border-color:var(--sun)}.flow li.me.lit::before{background:var(--sun)}
+.flow strong{display:block;font-size:17.5px;color:#fff;margin-bottom:5px;letter-spacing:-.01em}.flow .me strong{color:var(--sun)}
+.pass{position:absolute;left:0;top:0;z-index:2;padding:6px 10px;border-radius:8px;background:#fff;color:var(--ink);font:700 13px/1 var(--sans);opacity:0;pointer-events:none;white-space:nowrap}
+.pass.back{background:#FF9A8E}.pass.done{background:var(--sun)}
+.team .foot{margin-top:34px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;min-height:50px}
+.team .btn{border-color:#fff}
+
+/* About and experience */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 36px}
+.about .big{font-weight:500;font-size:clamp(20px,2.1vw,30px);line-height:1.38;letter-spacing:-.014em;text-wrap:pretty}
+.about .big+p{margin-top:18px;font-size:clamp(17px,1.4vw,20px);color:var(--soft)}
+#experience{margin-top:clamp(68px,8vw,116px);scroll-margin-top:22px}
+.jobs{margin-top:clamp(28px,4vw,52px)}
+.job{display:grid;grid-template-columns:minmax(150px,.55fr) minmax(0,1fr) minmax(0,1.35fr);gap:6px 36px;padding:26px 0;border-top:1.5px solid #BFD6EA}
+.job:last-child{border-bottom:1.5px solid #BFD6EA}
+.job>span{color:var(--soft);font-weight:500;padding-top:3px}
+.job h3{font-size:22px;letter-spacing:-.018em}.job h3 small{display:block;font-weight:500;font-size:17px;letter-spacing:0;color:var(--soft);margin-top:4px}
+.job ul{margin-top:8px;padding-left:1.1em}.job li{padding-left:3px;text-wrap:pretty}.job li+li{margin-top:5px}.job li::marker{color:var(--go)}
+
+/* How we work together */
+.steps{list-style:none;padding:0;counter-reset:step;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(28px,3.6vw,52px)}
+.steps li{counter-increment:step;padding-right:clamp(18px,2.4vw,40px)}
+.steps li::before{content:counter(step);display:block;margin-right:calc(-1*clamp(18px,2.4vw,40px));padding-bottom:8px;border-bottom:2px solid var(--line);font-weight:800;font-size:clamp(52px,5.4vw,84px);line-height:1;letter-spacing:-.05em;color:var(--go)}
+.steps h3{margin-top:18px;font-size:22px;letter-spacing:-.02em;text-wrap:balance}.steps p{margin-top:6px;text-wrap:pretty}
+.hours{margin-top:clamp(48px,5.4vw,84px);padding:clamp(20px,3.2vw,48px);border-radius:22px;background:var(--ink);color:#fff}
+#when{font-weight:800;font-size:clamp(22px,2.5vw,36px);line-height:1.16;letter-spacing:-.028em;text-wrap:balance}
+.days{list-style:none;padding:0;margin-top:clamp(18px,2.4vw,34px)}
+.days li{display:grid;grid-template-columns:150px minmax(0,1fr) 190px;gap:7px 26px;align-items:center;min-height:46px;font-weight:500}
+.days .day{grid-area:1/2;position:relative;height:16px;border-radius:8px;background:#2B3658;overflow:hidden}
+.days .day i{position:absolute;top:0;bottom:0;background:#46548A}.days .day .free{border-radius:8px;background:var(--sun)}
+.days b{grid-area:1/3;font-weight:700;text-align:right;white-space:nowrap}.days .you{color:var(--sun)}
+.days .axis{min-height:0;font-size:14px;color:#AEBBD8}.axis div{grid-area:1/2;display:flex;justify-content:space-between}.axis span{width:0;display:flex;justify-content:center;white-space:nowrap}.axis span:first-child{justify-content:flex-start}.axis span:last-child{justify-content:flex-end}
+.hours .live+p{margin-top:12px;font-size:14.5px;color:#AEBBD8}
+
+/* Contact */
+.contact{position:relative;padding-bottom:0!important}
+.contact .grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;align-items:end}
+.ways .act{margin-top:0}
+.addr{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:20px;font-weight:700;font-size:clamp(17px,1.5vw,21px);letter-spacing:-.01em}.addr span{overflow-wrap:anywhere}#copy{min-width:100px}
+#copied:not(.hide){margin-top:6px;font-size:15px;font-weight:500}
+.ways>.link{display:inline-flex;align-items:center;min-height:44px;font-size:16px}
+.shelf{display:flex;align-items:flex-end;gap:10px;min-height:128px;margin-top:44px}
+.shelf:not(:has(.cup)){min-height:64px}
+.shelf p{font-weight:600;padding-bottom:16px;margin-left:8px;max-width:26em}
+.end{background:var(--ink);color:#D5DEF2;padding:24px var(--gutter);font-size:15.5px}
+.end .wrap{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+
+@keyframes sun{from{transform:scale(.2)}}
+@keyframes up{from{transform:translateY(108%)}}
+@keyframes popup{0%{transform:translateY(102%)}70%{transform:translateY(-1.5%)}100%{transform:none}}
+@keyframes window{from{transform:translateY(70px);opacity:0}}
+@keyframes drop{0%{transform:translateY(-150px) rotate(-9deg);opacity:0}45%{opacity:1}100%{transform:none}}
+@keyframes steam{0%{transform:translateY(5px);opacity:0}45%{opacity:.85}100%{transform:translateY(-9px);opacity:0}}
+@keyframes wrote{0%,36%{background:#BFEBD2}100%{background:transparent}}
+@keyframes rival{0%,55%{background:#FFD3CC}100%{background:transparent}}
+@keyframes plot{from{stroke-dashoffset:1}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes fade{from{opacity:0}}
+@keyframes arrive{from{opacity:0;transform:translateY(16px)}}
+
+@media (max-width:1180px){
+ .flow{grid-template-columns:1fr;gap:0;margin-top:40px}
+ .flow::before{left:11px;right:auto;width:2px;top:12px;bottom:60px;height:auto}
+ .flow li{padding:0 0 28px 46px;max-width:36em}
+ .pass{width:29px;height:29px;padding:0;border-radius:50%;font-size:0}
+ .flow [data-tag]::after{content:attr(data-tag);display:inline-block;margin:-4px 0 -4px 10px;padding:5px 9px;border-radius:8px;background:#fff;color:var(--ink);font:700 13px/1 var(--sans);letter-spacing:0;vertical-align:1.5px}
+ .flow [data-tag="Sent back"]::after{background:#FF9A8E}.flow .me [data-tag]::after{background:var(--sun)}
+ .sh,.rota td>.none,.rota .cant>.why{height:74px}.mgr,.verdict{min-height:204px}.verdict{font-size:18.5px}.picks .btn{flex:0 0 auto}
+ .deck{grid-template:"picks picks" auto "rota rota" auto "say mgr" auto "sample sample" auto/minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:1120px){.pane{padding:14px 16px 16px}.name span{display:none}}
+@media (max-width:1280px){.verdict:has(.no){font-size:17px}}
+@media (max-width:1310px){.status{min-height:4.2em}}
+@media (max-width:1050px){.hint{--rows:5}.ln{min-height:60px}}
+@media (max-width:820px){
+ .bar .wrap{gap:12px}.bar .wrap>nav{margin-left:auto}.bar .wrap>nav a:not(.keep){display:none}
+ .menu{display:block}.menu summary{display:flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid var(--ink);border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;list-style:none}
+ .menu summary::-webkit-details-marker{display:none}.menu[open] summary{background:var(--ink);color:#fff}
+ .menu nav{position:absolute;inset:100% 0 auto;display:grid;gap:0!important;max-height:calc(100svh - 66px);overflow:auto;padding:4px var(--gutter) 12px;background:var(--sky);box-shadow:0 26px 34px -22px rgba(18,52,104,.7)}
+ .menu nav a{justify-content:flex-start;min-height:52px;font-size:19px;font-weight:700}.menu nav a+a{border-top:1.5px solid #BFD6EA}
+ .name{display:inline-flex;align-items:center;min-height:44px}
+}
+@media (max-width:820px){small .long{display:none}small .short{display:inline}.verdict:has(.no){font-size:16.5px}.verdict span{font-size:15px;margin-top:6px}.mgr,.verdict{min-height:214px}.verdict{padding:12px 16px}}
+@media (max-width:767px){.mgr,.verdict{min-height:238px}.shelf{margin-top:24px}.shelf:has(.cup){min-height:0}.end .wrap{justify-content:flex-start;gap:0 24px}.end span{padding-block:3px}.end span:nth-child(3){flex-basis:100%}.end a{display:inline-flex;align-items:center;min-height:44px}}
+@media (max-width:900px){
+ .top{grid-template-columns:1fr;gap:0}.say{padding:8px 0 14px}
+ .desk{height:clamp(230px,34vh,420px)}
+ .behind{inset:0 calc(-1*var(--gutter))}.behind img{left:0}.behind::before{left:3vh;width:42vh;height:42vh}
+ .hint{--rows:4}.app{grid-template-columns:1fr}.pane+.pane{border-left:0;border-top:1px solid var(--line)}.status{min-height:2.8em}
+ pre{font-size:clamp(9.4px,2.55vw,13px)}pre b{padding:0 6px}
+ .proj,.proj.flip,.pair,.contact .grid,.about,.story.wide dl{grid-template-columns:minmax(0,1fr)}.proj.flip .stage{order:0}
+ .stage,.pair .stage{min-height:0}.pair article+article{margin-top:34px}
+ .layers{grid-template-columns:minmax(0,1fr)}.tower{display:none}.floor li{padding-block:16px}.floor li::before{top:16px;bottom:16px}.flow li{padding-bottom:20px}
+ section.sec{padding-block:clamp(52px,7.4vw,66px)}#experience{margin-top:52px}.proj .tell{padding-top:0}
+ .job{grid-template-columns:1fr}
+ .planhead{grid-template:"name" auto "text" auto "tech" auto/minmax(0,1fr)}.planhead div p:first-child{margin-top:12px}
+ .steps{grid-template-columns:minmax(0,1fr)}.axis .six{display:none}
+ .steps li{position:relative;padding:0 0 24px 56px}.steps li:last-child{padding-bottom:0}
+ .steps li::before{position:absolute;left:0;top:-5px;margin:0;padding:0;border:0;font-size:38px}
+ .steps li:not(:last-child)::after{content:"";position:absolute;left:10px;top:44px;bottom:8px;width:2px;background:var(--line)}
+ .steps h3{margin-top:0}
+}
+@media (max-width:640px){
+ .act .btn{flex:1 1 auto}.act .link{flex-basis:100%;justify-content:center;margin:0}.say .act{gap:8px}.say .btn{padding:0 10px;font-size:15.5px}h1{font-size:clamp(39px,12vw,60px)}
+ .cup{width:58px}.cups{gap:4px;right:-10px}.behind img{left:-14px}
+ .inv{grid-template-columns:1fr}.lane{grid-template-columns:1fr}.lane .bar2,.ask .foot{grid-column:1}
+ .long{display:none}.short{display:inline}.key{display:block}
+ .deck{margin-inline:calc(8px - var(--gutter));padding:14px 6px 16px;gap:14px;grid-template:"picks" auto "say" auto "rota" auto "mgr" auto "sample" auto/minmax(0,1fr)}
+ .sample{margin-inline:8px}.picks{gap:8px}.picks .btn{flex:1 1 auto}
+ .verdict{min-height:190px;font-size:18px}
+ .rota-card{padding:4px 2px 10px;border-radius:14px}.rota :is(th,td){padding:1px}.rota thead th{padding:7px 0;font-size:14px}
+ .rota th:first-child{width:50px;padding-left:5px}.rota tbody th{font-size:14px;letter-spacing:-.02em}
+ .clash>.sh{box-shadow:inset 0 0 0 3px var(--no)}.mgr{min-height:158px;padding:16px}
+ .sh,.rota td>.none,.rota .cant>.why{height:54px;border-radius:10px;gap:4px}.sh b,.refused b{font-size:18px}.sh small,.refused small{font-size:12.5px}.rota .cant>.why{font-size:12px}
+ .rota td::before{inset:1px!important}.refused{inset:1px;border-radius:10px;gap:4px}.pill{padding:5px 7px;font-size:12px}
+ .days li{grid-template-columns:minmax(0,1fr) auto;gap:7px 10px;padding:7px 0;font-size:16px}.days .day{grid-area:2/1/auto/span 2}.days b{grid-area:1/2}.axis div{grid-area:1/1/auto/span 2}
+ .addr{column-gap:10px}#copy{min-width:88px}
+ .job{padding:16px 0}.job li,.job p{font-size:16px}
+ .fix{padding:12px}.sheet{padding:14px}.track{margin-bottom:10px}.hint{min-height:calc(var(--rows)*1.42em + 20px);padding:10px 14px;font-size:17px}#fix-rows{gap:9px}.sheet .foot{margin-top:11px}.cols,.ln{grid-template-columns:minmax(0,1fr) 62px 76px;gap:0 8px}.cols{padding:11px 14px 6px;font-size:13.5px}.ln{min-height:54px;padding:4px 12px;font-size:16.5px;line-height:1.2}.ln.ok b::before{margin-right:10px}
+ .sys text,.yt text{font-size:20px}.sys text{transform:translateY(2px)}.sys text:nth-last-child(2){transform:translateY(-2px)}
+ .shelf{flex-wrap:wrap}.shelf p{flex-basis:100%;margin:0;order:-1;padding:0}
+}
+@media (max-width:480px){.hint{--rows:5}}
+@media (max-width:430px){.name{font-size:18px}.bar nav{gap:12px;font-size:15px}.bar .wrap{gap:10px}}
+@media (max-width:410px){.status{min-height:4.2em}}
+@media (max-width:389px){.hint{--rows:6}.fix:is([data-step=hand],[data-step=done]) :is(.cols,.ln){grid-template-columns:minmax(0,1fr) 52px 69px}.ln.ok b::before{margin:0 7px 1px 2px;width:6px;height:11px}.name{font-size:17px}.bar nav{gap:6px}.bar .wrap{gap:8px}.menu summary{padding:0 9px}}
+@media (max-width:374px){.verdict{min-height:192px}.mgr{min-height:172px}.deck{padding-inline:4px}.rota-card{padding-inline:1px}.rota th:first-child{width:46px;padding-left:3px}.rota tbody th{font-size:13px}}
+@media (max-width:359px){.fix{padding-inline:6px}.sheet{padding-inline:10px}.hint{font-size:16px}.cols,.ln{grid-template-columns:minmax(0,1fr) 50px 72px;gap:0 5px}.fix:is([data-step=hand],[data-step=done]) :is(.cols,.ln){grid-template-columns:minmax(0,1fr) 48px 66px}.cols{padding-inline:12px}.ln{padding-inline:10px}.cols{font-size:12.5px}.ln{font-size:15.5px}.win header{flex-wrap:wrap}.verdict{min-height:214px}}
+@media (pointer:coarse),(max-width:640px){.name,.end a{display:inline-flex;align-items:center;min-height:44px}.drink,.pane .link{min-height:44px}.tech a,.job a{padding-block:13px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.sys circle.m{display:none}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#work">Skip to my work</a>
+<div class="bar"><div class="wrap">
+  <a class="name" href="#top">Khush Pachghare<span>Senior software developer</span></a>
+  <nav aria-label="Page"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#ai">AI team</a><a class="keep" href="#contact">Contact</a><a href="Khush_Pachghare_Resume.pdf" download>Resume</a></nav>
+  <details class="menu" id="more-links"><summary>Menu</summary><nav aria-label="Menu"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#ai">AI team</a><a href="#contact">Contact</a><a href="Khush_Pachghare_Resume.pdf" download>Resume</a></nav></details>
+</div></div>
+
+<main>
+<div class="first">
+  <div class="wrap top">
+    <div class="say">
+      <h1 aria-label="I build web applications, end to end."><span aria-hidden="true"><i>I build web</i></span><span aria-hidden="true"><i>applications,</i></span><span aria-hidden="true"><i>end to end.</i></span></h1>
+      <p>Hi, I’m Khush, a senior software developer in India. I build business web applications: the screens, the APIs, the database, and the connections to other systems.</p>
+      <p>4+&nbsp;years of full-stack work with C#, .NET, Angular and SQL&nbsp;Server.</p>
+      <div class="act">
+        <a class="btn" href="#contact">Get in touch</a>
+        <button class="btn ghost live" type="button" id="try">Order me an espresso</button>
+        <a class="link" href="Khush_Pachghare_Resume.pdf" download>Download my resume</a>
+      </div>
+    </div>
+    <div class="desk" id="desk">
+      <div class="behind"><img src="khush.webp" width="1159" height="1108" alt="Khush smiling, arms folded, leaning on the app window below"></div>
+      <div class="cups" id="cups" aria-hidden="true"></div>
+    </div>
+  </div>
+  <section class="wrap app" id="app" aria-label="Demo: a small coffee ordering app">
+    <form class="pane" id="form">
+      <h2>The screen <small>what people use</small></h2>
+      <fieldset id="menu"><legend>Choose a drink</legend>
+        <label class="drink"><input type="radio" name="drink" value="1" checked>Espresso<em data-left="1">9 left</em></label>
+        <label class="drink"><input type="radio" name="drink" value="2">Flat white<em data-left="2">6 left</em></label>
+        <label class="drink"><input type="radio" name="drink" value="3">Cold brew<em data-left="3">1 left</em></label>
+      </fieldset>
+      <div class="row live">
+        <div class="qty"><button type="button" id="less" aria-label="One less">&minus;</button><output id="qty" aria-live="polite">1</output><button type="button" id="more" aria-label="One more">+</button></div>
+        <button class="btn order" type="submit" id="order">Order</button>
+      </div>
+      <p class="status live" id="status" role="status">Pick a drink and follow your order.</p>
+      <button class="link live" type="button" id="race">What if two people order the last one?</button>
+    </form>
+    <div class="pane api">
+      <h2>The API <small>checks the rules, in C#</small></h2>
+<pre id="code" tabindex="0" aria-label="C# code that handles an order"><b>app.<u>MapPost</u>(<s>"/orders"</s>, <u>async</u> (NewOrder o, Db db) =&gt;</b><b>{</b><b>  <u>if</u> (o.Qty &lt; 1) <u>return</u> BadRequest();</b><b>  <u>var</u> item = <u>await</u> db.Items.FindAsync(o.ItemId);</b><b>  <u>if</u> (item <u>is null</u>) <u>return</u> NotFound();</b><b>  <u>var</u> order = <u>new</u> Order(item.Id, o.Qty);</b><b>  db.Orders.Add(order);</b><b>  <u>while</u> (item.Stock &gt;= o.Qty)</b><b>  {</b><b>    item.Stock -= o.Qty; <q>// Item has a rowversion</q></b><b>    <u>try</u> { <u>await</u> db.SaveChangesAsync(); }</b><b>    <u>catch</u> (DbUpdateConcurrencyException)</b><b>    { <u>await</u> db.Entry(item).ReloadAsync(); <u>continue</u>; }</b><b>    <u>return</u> Created(<s>$"/orders/{order.Id}"</s>, order);</b><b>  }</b><b>  <u>return</u> Conflict();</b><b>});</b></pre>
+    </div>
+    <div class="pane">
+      <h2>The database <small>remembers it</small></h2>
+      <table><caption>Items</caption><thead><tr><th scope="col">Name</th><th scope="col">Stock</th></tr></thead><tbody id="items"><tr><td>Espresso</td><td>9</td></tr><tr><td>Flat white</td><td>6</td></tr><tr><td>Cold brew</td><td>1</td></tr></tbody></table>
+      <table><caption>Orders</caption><thead><tr><th scope="col">Id</th><th scope="col">Item</th><th scope="col">Qty</th></tr></thead><tbody id="orders"><tr><td colspan="3" style="text-align:left">No orders yet</td></tr></tbody></table>
+    </div>
+    <div class="ticket" id="ticket" aria-hidden="true"></div>
+  </section>
+  <p class="wrap note">A small demo. The API and database are simulated in your browser, so nothing is sent anywhere.</p>
+</div>
+
+<section class="sec" id="work"><div class="wrap">
+  <h2>Things I’ve fixed and built</h2>
+  <p class="lead">The products from my job belong to Wenodo. I show my part in them, with made-up data and no real screens or names.</p>
+
+  <article class="proj flip" id="epos">
+    <div class="tell"><h3>Sales figures that match the till</h3>
+      <p>The sales in our report didn’t always match the EPOS, the system behind the till. Making them match was my hardest task so far.</p>
+      <p>Our dashboard showed 2,500+ mismatches. Working with AI and a colleague, I found the causes and fixed them. I guided two junior interns who worked on it with me. Now it shows 0, and the customer can check each day’s sales much more accurately.</p>
+      <p class="tech">At work: C#, SQL Server, REST APIs</p>
+      <details class="story"><summary>How we did it</summary><dl>
+        <div><dt>What I did</dt><dd>A mismatch is one figure, such as net sales, discounts or tips, that is different in the EPOS’s own report and in ours. We looked for the cause, not only the wrong number: a sale after midnight counted on the next day, a refund not taken off, or a discount counted twice on a split bill. The dashboard and the import of the EPOS’s figures are my colleagues’ work. My part was finding the causes and fixing them, together with a colleague. I guided two junior interns: I gave them tasks and checked their work. I wrote the instructions for the AI and used my own knowledge of the code.</dd></div>
+        <div><dt>How I checked it</dt><dd>I compared our figures with the EPOS’s own report, also for days that already matched, so a fix didn’t break another day. I used a development and a test database, and only read production data.</dd></div>
+      </dl></details></div>
+    <div class="stage fix" id="fix" role="group" aria-label="Demo: find the number that doesn’t match" data-step="done"><div class="sheet">
+      <div class="track" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p class="hint" id="fix-say" role="status">The till’s day ends at 4:00 in the morning, ours ended at midnight. With the same rule, all three days match.</p>
+      <div class="cols" id="fix-head" aria-hidden="true"><span>Drinks</span><span>EPOS</span><span>Our report</span></div>
+      <ul id="fix-rows"><li><div class="ln ok"><b>Friday</b><span><span class="hide">, EPOS </span>126.50</span><span><span class="hide">, Our report </span>126.50<span class="hide">, matches</span></span></div></li><li><div class="ln ok"><b>Saturday</b><span><span class="hide">, EPOS </span>149.50</span><span><span class="hide">, Our report </span>149.50<span class="hide">, matches</span></span></div></li><li><div class="ln ok"><b>Sunday</b><span><span class="hide">, EPOS </span>95.50</span><span><span class="hide">, Our report </span>95.50<span class="hide">, matches</span></span></div></li></ul>
+      <div class="foot"><span id="fix-step">Made-up sales</span><button class="btn small live" type="button" id="fix-go" hidden>Start again</button></div>
+    </div></div>
+  </article>
+
+  <article class="plan" id="planner">
+    <div class="tell planhead"><h3>Shift planner</h3>
+      <div><p>Shift plans change every day, and one wrong swap can leave a shift empty or someone booked twice. I build the features for this at work: shift planning, swaps, availability, open shifts and reports.</p>
+      <p class="live">Swap two shifts and see what the app lets through.</p></div>
+      <p class="tech">At work: Angular, RxJS, C#, ASP.NET Core, SQL Server</p></div>
+    <div class="stage deck" id="deck">
+      <div class="picks live"><button class="btn small" type="button" id="ex-yes">A swap that works</button><button class="btn small" type="button" id="ex-no">One that doesn’t</button><button class="btn small" type="button" id="reset">Start again</button></div>
+      <p class="verdict live" id="plan-say" role="status">Pick a shift, then a shift of another person.</p>
+      <div class="rota-card">
+        <table class="rota"><caption class="hide">This week’s shifts</caption><thead><tr><th scope="col"><span class="hide">Person</span></th><th scope="col">Wed</th><th scope="col">Thu</th><th scope="col">Fri</th><th scope="col">Sat</th><th scope="col">Sun</th></tr></thead><tbody id="rota">
+          <tr><th scope="row">Anna</th><td data-p="0" data-d="0"><span class="sh e"><b><span class="long">Early</span><span class="short">E</span></b><small><span class="long">8:00 to 14:00</span><span class="short">8–14</span></small></span></td><td data-p="0" data-d="1"><span class="sh e"><b><span class="long">Early</span><span class="short">E</span></b><small><span class="long">8:00 to 14:00</span><span class="short">8–14</span></small></span></td><td data-p="0" data-d="2"><span class="sh l"><b><span class="long">Late</span><span class="short">L</span></b><small><span class="long">16:00 to 22:00</span><span class="short">16–22</span></small></span></td><td data-p="0" data-d="3"><span class="none"><span class="hide">No shift</span></span></td><td data-p="0" data-d="4"><span class="none"><span class="hide">No shift</span></span></td></tr>
+          <tr><th scope="row">Marco</th><td data-p="1" data-d="0"><span class="sh l"><b><span class="long">Late</span><span class="short">L</span></b><small><span class="long">16:00 to 22:00</span><span class="short">16–22</span></small></span></td><td data-p="1" data-d="1"><span class="none"><span class="hide">No shift</span></span></td><td data-p="1" data-d="2"><span class="sh e"><b><span class="long">Early</span><span class="short">E</span></b><small><span class="long">8:00 to 14:00</span><span class="short">8–14</span></small></span></td><td data-p="1" data-d="3"><span class="none"><span class="hide">No shift</span></span></td><td data-p="1" data-d="4"><span class="sh l"><b><span class="long">Late</span><span class="short">L</span></b><small><span class="long">16:00 to 22:00</span><span class="short">16–22</span></small></span></td></tr>
+          <tr><th scope="row">Sofia</th><td class="cant" data-p="2" data-d="0"><span class="why"><span class="long">Can’t work</span><span class="short">Can’t</span></span></td><td data-p="2" data-d="1"><span class="sh l"><b><span class="long">Late</span><span class="short">L</span></b><small><span class="long">16:00 to 22:00</span><span class="short">16–22</span></small></span></td><td class="cant" data-p="2" data-d="2"><span class="why"><span class="long">Can’t work</span><span class="short">Can’t</span></span></td><td data-p="2" data-d="3"><span class="sh e"><b><span class="long">Early</span><span class="short">E</span></b><small><span class="long">8:00 to 14:00</span><span class="short">8–14</span></small></span></td><td data-p="2" data-d="4"><span class="sh e"><b><span class="long">Early</span><span class="short">E</span></b><small><span class="long">8:00 to 14:00</span><span class="short">8–14</span></small></span></td></tr>
+          <tr><th scope="row">Tom</th><td data-p="3" data-d="0"><span class="none"><span class="hide">No shift</span></span></td><td class="cant" data-p="3" data-d="1"><span class="why"><span class="long">Can’t work</span><span class="short">Can’t</span></span></td><td data-p="3" data-d="2"><span class="none"><span class="hide">No shift</span></span></td><td data-p="3" data-d="3"><span class="sh l"><b><span class="long">Late</span><span class="short">L</span></b><small><span class="long">16:00 to 22:00</span><span class="short">16–22</span></small></span></td><td data-p="3" data-d="4"><span class="none"><span class="hide">No shift</span></span></td></tr>
+        </tbody></table>
+        <p class="key">E = early, 8:00 to 14:00. L = late, 16:00 to 22:00.</p>
+      </div>
+      <div class="mgr live" id="mgr"><p id="mgr-text">If the rules allow a swap, the manager decides here.</p><div class="foot" id="mgr-foot" hidden><button class="btn small" type="button" id="approve" aria-describedby="mgr-text">Approve</button><button class="btn ghost small" type="button" id="decline" aria-describedby="mgr-text">Decline</button></div></div>
+      <p class="sample">A small sample in plain JavaScript, with made-up people. Nothing is sent anywhere.</p>
+    </div>
+    <details class="story wide"><summary>How it works</summary><dl>
+      <div><dt>What I built</dt><dd>The features are part of software that hospitality and retail businesses use. I look after its large AngularJS code and build the new features in Angular.</dd></div>
+      <div><dt>What has to be right</dt><dd>The rules have to hold on the server, not only on the screen, because two people can ask for the same shift at the same moment.</dd></div>
+    </dl></details>
+  </article>
+
+  <article class="proj" id="invoice">
+    <div class="stage inv" id="inv">
+      <div class="paper"><strong data-k="supplier">Northgate Foods</strong><span data-k="number">INV-2041</span>, <span data-k="date">14 Nov 2026</span>
+        <dl><dt>Flour 25 kg × 4</dt><dd data-line>72.00</dd><dt>Olive oil 5 L × 6</dt><dd data-line>204.00</dd><dt>Tomatoes × 8</dt><dd data-line>136.00</dd><dt class="tot">Total</dt><dd class="tot" data-k="total">412.00</dd></dl>
+        <div class="scan"></div></div>
+      <div class="rec"><strong>Database record</strong><dl><dt>Supplier</dt><dd data-r="supplier">Northgate Foods</dd><dt>Number</dt><dd data-r="number">INV-2041</dd><dt>Date</dt><dd data-r="date">2026-11-14</dd><dt>Lines</dt><dd data-r="lines">3 items</dd><dt>Total</dt><dd data-r="total">412.00</dd></dl></div>
+      <div class="foot"><button class="btn small live" type="button" id="read">Read the invoice</button><span id="inv-says" role="status"></span></div>
+    </div>
+    <div class="tell"><h3>Invoice reader</h3>
+      <p>Supplier invoices arrived as PDFs, and people typed them in by hand. I built the service that reads them instead. It runs in production and replaced the typing.</p>
+      <p class="tech">C#, GPT API, SQL Server, Windows Services</p>
+      <details class="story"><summary>How it works</summary><dl>
+        <div><dt>What I built</dt><dd>A Windows Service that sends each PDF to a GPT model, gets structured data back and saves it to SQL Server.</dd></div>
+        <div><dt>What has to be right</dt><dd>A model can misread a number, so the result has to be checked. In the sample above, the lines must add up to the total.</dd></div>
+      </dl></details></div>
+  </article>
+
+  <article class="proj flip" id="baton">
+    <div class="stage bat" data-play>
+      <div class="win" role="group" aria-label="Demo of Baton with sample data">
+        <header><strong id="acct">Personal account</strong><button class="live" type="button" id="swap">Switch account</button></header>
+        <div class="lane"><strong>Planner</strong><span>Writing the plan</span><div class="bar2"><i class="p"></i></div></div>
+        <div class="lane ask"><strong>Builder</strong><span id="reply" role="status">Wants to install a package</span><div class="foot live"><button type="button" id="allow">Allow</button><button type="button" class="n" id="deny">Deny</button><button type="button" class="link" id="again" style="color:#fff;background:none;padding:0 6px" hidden>Ask again</button></div></div>
+        <div class="lane"><strong>Tester</strong><span>Saving the evidence</span><div class="bar2"><i class="t"></i></div></div>
+      </div>
+    </div>
+    <div class="tell"><h3>Baton</h3>
+      <p>With several AI agents working at once, it’s easy to lose track of who does what and who is waiting for me. So I built my own desktop app for it, in my own time.</p>
+      <p class="tech">Electron, React, Node.js</p>
+      <details class="story"><summary>How it works</summary><dl>
+        <div><dt>What I built</dt><dd>It shows every chat, agent and terminal, switches accounts with one button, and makes an agent ask before it acts.</dd></div>
+        <div><dt>What has to be right</dt><dd>The decision stays with a person. An agent waits until I allow it or say no.</dd></div>
+      </dl></details></div>
+  </article>
+
+  <div class="pair">
+    <article id="systems"><div class="stage sys"><svg viewBox="0 0 480 300" role="img" aria-label="Tills, bookings and shifts pass through one service to accounts, stock and payroll">
+      <g fill="none" stroke="#7FAFD6" stroke-width="2.5"><path id="p1" d="M112 50C175 50 170 150 240 150S305 50 368 50"/><path id="p2" d="M112 150H368"/><path id="p3" d="M112 250C175 250 170 150 240 150S305 250 368 250"/></g>
+      <g fill="#fff" stroke="#17203D" stroke-width="2.5"><rect x="4" y="27" width="108" height="46" rx="11"/><rect x="4" y="127" width="108" height="46" rx="11"/><rect x="4" y="227" width="108" height="46" rx="11"/><rect x="368" y="27" width="108" height="46" rx="11"/><rect x="368" y="127" width="108" height="46" rx="11"/><rect x="368" y="227" width="108" height="46" rx="11"/></g>
+      <g fill="#2B4BF2"><circle class="m" r="7"><animateMotion dur="3.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle><circle class="m" r="7"><animateMotion dur="2.8s" begin="-1.2s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle><circle class="m" r="7"><animateMotion dur="3.8s" begin="-2.1s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle></g>
+      <rect x="190" y="112" width="100" height="76" rx="16" fill="#17203D"/>
+      <g text-anchor="middle"><text x="58" y="55">Tills</text><text x="58" y="155">Bookings</text><text x="58" y="255">Shifts</text><text x="422" y="55">Accounts</text><text x="422" y="155">Stock</text><text x="422" y="255">Payroll</text><text x="240" y="146" style="fill:#fff">One</text><text x="240" y="165" style="fill:#fff">service</text></g></svg></div>
+      <div class="tell"><h3>Systems that talk to each other</h3>
+      <p>The till knows what was sold, but the accounts and the payroll live in other companies’ systems. At work I build and look after the connections between them.</p>
+      <p class="tech">REST APIs, OAuth 2.0, SAML, C#, Windows Services</p>
+      <details class="story"><summary>How it works</summary><dl>
+        <div><dt>One problem I fixed</dt><dd>An accounting system takes only so many requests a minute, and it refused bills when too many came at once. The service now waits until the next minute starts and sends the refused request again. I said no to a fixed 60-second wait, because the next minute can be two seconds away.</dd></div>
+        <div><dt>What has to be right</dt><dd>No bill may get lost or be saved twice. The second request carries the same key as the first. If the first one did get through, the accounting system sees the key and doesn’t save the bill again.</dd></div>
+      </dl></details></div></article>
+    <article id="youtube"><div class="stage yt" data-play><div><svg viewBox="0 0 480 220" role="img" aria-label="Sample chart of a video’s views growing over seven days">
+      <g stroke="#D9E3EE" stroke-width="1.5"><path d="M0 40H480M0 100H480M0 160H480"/></g>
+      <path class="plot" pathLength="1" d="M4 182C60 178 92 172 132 152S210 116 250 108 330 92 372 56 440 30 474 24" fill="none" stroke="#2B4BF2" stroke-width="5" stroke-linecap="round"/>
+      <text x="0" y="212">Day 1</text><text x="480" y="212" text-anchor="end">Day 7</text><text x="0" y="28">Views</text></svg>
+      <div class="units">7,000 of 10,000 units used today<div><i></i></div></div></div></div>
+      <div class="tell"><h3>YouTube data miner</h3>
+      <p>For other people’s videos, YouTube shows the current numbers, but not how they grew. I built my own service that records them over time, within the free API’s daily limit. The code is public.</p>
+      <p class="tech">.NET 9, SQL Server, ADO.NET. <a href="https://github.com/Khushnp/youtube-data-miner">Read the code on GitHub</a></p>
+      <details class="story"><summary>How it works</summary><dl>
+        <div><dt>What I built</dt><dd>A .NET Windows Service that records video performance on a schedule in SQL Server, with a small dashboard in the same program.</dd></div>
+        <div><dt>What has to be right</dt><dd>Two calls must never reserve the same units, so each reservation is one SERIALIZABLE transaction in SQL Server.</dd></div>
+      </dl></details></div></article>
+  </div>
+</div></section>
+
+<section class="sec tint" id="about"><div class="wrap">
+  <div class="about"><h2>About me</h2>
+    <div><p class="big">I’m a computer science engineer from Bhopal, in the middle of India. I started with a healthcare web application, then worked on payments and invoicing, and now build software for restaurants and shops. I like to agree what finished looks like before I start.</p>
+    <p>I speak English, Hindi and Marathi.</p></div></div>
+  <div id="experience"><h2>Experience</h2>
+  <div class="jobs">
+    <div class="job"><span>Dec 2025 to now</span><h3>Senior Software Developer<small>Wenodo, Bhopal</small></h3><div><p>Workforce and restaurant software. I’m responsible for features, integrations and production support, talk directly with customers, and help other developers when they’re stuck.</p><ul>
+      <li>Our sales figures didn’t always match the till’s, and the dashboard showed 2,500+ mismatches. With a colleague, I found the causes and fixed them, and I guided two junior interns who worked on it too. Now it shows 0.</li>
+      <li>AngularJS no longer gets updates, and the application is large. I move it to Angular in steps, while people keep using it.</li>
+      <li>Invoices were typed in by hand. Now a service I built reads the PDFs with GPT.</li>
+      <li>Bills failed at the accounting system’s limit of requests a minute. Now the service waits for the next minute and sends them again.</li>
+    </ul></div></div>
+    <div class="job"><span>Nov 2023 to Dec 2025</span><h3>Junior Software Developer<small>Symtrax, Pune</small></h3><div><p>Cloud invoicing software connected to ERP systems.</p><ul>
+      <li>Added Google and Microsoft single sign-on with SAML.</li>
+      <li>Built automatic logout across browser tabs.</li>
+      <li>Worked on ERP and e-invoicing integrations, including Chorus Pro, France’s public invoicing portal.</li>
+    </ul></div></div>
+    <div class="job"><span>Dec 2022 to Nov 2023</span><h3>Software Developer<small>Intelliquity, Pune</small></h3><div><p>A payments platform for businesses.</p><ul>
+      <li>Built REST APIs and SQL Server stored procedures.</li>
+      <li>Built bulk file transfer, email and mobile push notifications.</li>
+      <li>Rebuilt screens in Angular and JavaScript.</li>
+    </ul></div></div>
+    <div class="job"><span>Feb to Jul 2022</span><h3>Programmer Analyst Trainee<small>Cognizant, Pune</small></h3><p>Internship. Built a healthcare web application with ASP.NET Core in a team of four, and deployed it to Azure.</p></div>
+    <div class="job"><span>2018 to 2022</span><h3>B.E. Computer Science<small>Prof. Ram Meghe Institute of Technology and Research</small></h3><p>Computer Science and Engineering, CGPA 9.28 out of 10. Co-author of a paper on <a href="https://ijircce.com/article/implementation-of-flight-fare-prediction-model-using-data-science-and-machine-learning-algorithmsku-12981">flight fare prediction with machine learning</a>, IJIRCCE, 2022.</p></div>
+  </div></div>
+</div></section>
+
+<section class="sec sky" id="skills"><div class="wrap">
+  <h2>From the screen down to the server</h2>
+  <p class="lead">Full-stack means one person can follow a problem through every layer. These are mine.</p>
+  <div class="layers">
+    <div class="tower" aria-hidden="true"><div class="iso" id="iso">
+      <div class="slab" style="--n:5"><svg viewBox="0 0 60 60"><path d="M10 22l20-10 20 10v18L30 50 10 40zM10 22l20 10 20-10M30 32v18"/></svg></div>
+      <div class="slab" style="--n:4"><svg viewBox="0 0 60 60"><path d="M10 12h40v28H28L18 50V40h-8zM21 27l6 6 12-13"/></svg></div>
+      <div class="slab" style="--n:3"><svg viewBox="0 0 60 60"><circle cx="13" cy="30" r="6"/><circle cx="46" cy="14" r="6"/><circle cx="46" cy="46" r="6"/><path d="M19 27l21-10M19 33l21 10"/></svg></div>
+      <div class="slab" style="--n:2"><svg viewBox="0 0 60 60"><ellipse cx="30" cy="15" rx="18" ry="7"/><path d="M12 15v30c0 4 8 7 18 7s18-3 18-7V15M12 30c0 4 8 7 18 7s18-3 18-7"/></svg></div>
+      <div class="slab" style="--n:1"><svg viewBox="0 0 60 60"><path d="M22 10c-8 0-8 4-8 9s0 9-6 11c6 2 6 6 6 11s0 9 8 9M38 10c8 0 8 4 8 9s0 9 6 11c-6 2-6 6-6 11s0 9-8 9"/></svg></div>
+      <div class="slab" style="--n:0"><svg viewBox="0 0 60 60"><rect x="7" y="9" width="46" height="42" rx="5"/><path d="M7 20h46M15 30h14M15 38h14M37 30h8v12h-8z"/></svg></div>
+    </div></div>
+    <ol class="floor" id="floor">
+      <li><h3>Frontend</h3><p>The part people click: forms, lists and pages that stay clear when the data gets busy.</p><p class="tech">Angular, AngularJS, TypeScript, RxJS, JavaScript, HTML, CSS</p></li>
+      <li><h3>Backend</h3><p>The rules behind the screen, and the services that keep working when nobody is watching.</p><p class="tech">C#, .NET, ASP.NET Core, Web API, Entity Framework, ADO.NET, Windows Services</p></li>
+      <li><h3>Data</h3><p>Where the truth lives. I design for it, query it and tune what is slow.</p><p class="tech">SQL Server, stored procedures, query tuning</p></li>
+      <li><h3>Connections</h3><p>Sign-in, tills, accounting and the other systems a company already uses.</p><p class="tech">REST APIs, OAuth 2.0, SAML, Lightspeed, Zoho Books</p></li>
+      <li><h3>AI</h3><p>Used where it saves real typing, with a person deciding what counts as finished.</p><p class="tech">Agent teams, agent skills, GPT APIs, structured data from documents</p></li>
+      <li><h3>Delivery</h3><p>Tested on a development and a test database, then compared with production data, which is only read.</p><p class="tech">Git, Docker, Azure, CI/CD, Postman, Swagger</p></li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="sec team" id="ai"><div class="wrap">
+  <h2>I run AI agents like a real team</h2>
+  <p class="lead">I set the goal, write the agents’ instructions and approve the result. Nothing is committed or published until I say so. Seven agents do the steps in between, each with one job. AI makes mistakes, so its work is tested in more than one way, by testers who never see the design or the developer’s notes.</p>
+  <ol class="flow" id="flow">
+    <li class="me"><strong>Khush</strong>Describes the finished product</li>
+    <li><strong>Analyst</strong>Writes down what is needed and what must not change</li>
+    <li><strong>Architect</strong>Chooses what to build, and where</li>
+    <li><strong>Developer</strong>Writes the code and its unit tests</li>
+    <li><strong>Senior developer</strong>Reviews it and sends it back if it’s wrong</li>
+    <li><strong>Two testers</strong>One tests the code, the other runs the real product</li>
+    <li><strong>Test lead</strong>Checks that every pass has real evidence</li>
+    <li class="me"><strong>Khush</strong>Approves it, or sends it back</li>
+  </ol>
+  <div class="foot live"><button class="btn small" type="button" id="run">Run it again</button><span id="run-says" role="status"></span></div>
+</div></section>
+
+<section class="sec" id="together"><div class="wrap">
+  <h2>How I work</h2>
+  <ol class="steps">
+    <li><h3>Agree what finished looks like</h3><p>I ask questions until everyone sees the same result.</p></li>
+    <li><h3>A short plan</h3><p>What gets built, in which order, and what could go wrong, before any code.</p></li>
+    <li><h3>Working pieces to try</h3><p>People use each part when it’s ready, so nothing surprises them at the end.</p></li>
+    <li><h3>Look after it</h3><p>Once it’s live, I support it in production and fix what comes up.</p></li>
+  </ol>
+  <div class="hours">
+    <p id="when">I’m free to talk from 7 to 11 PM in India.</p>
+    <ul class="days live" id="days"></ul>
+    <p class="live">Lighter part of each line: 9 to 5 there.</p>
+  </div>
+</div></section>
+
+<section class="sec sky contact" id="contact"><div class="wrap">
+  <div class="grid">
+    <div><h2>Tell me about your team</h2>
+      <p class="lead">I’d like to join a team that builds business software and keeps it running. I’m open to permanent and contract roles, and happy to work remotely with teams anywhere.</p></div>
+    <div class="ways">
+      <div class="act"><a class="btn" href="mailto:khushpachghare1@gmail.com?subject=Hello%20Khush">Email me</a><a class="btn ghost" href="https://www.linkedin.com/in/khush-pachghare/">Message me on LinkedIn</a><a class="btn ghost" href="Khush_Pachghare_Resume.pdf" download>Download my resume</a></div>
+      <p class="addr"><span id="addr">khushpachghare1@gmail.com</span><button class="btn ghost small live" type="button" id="copy">Copy</button></p>
+      <p class="hide" id="copied" role="status"></p>
+      <a class="link" href="https://github.com/Khushnp">GitHub</a>
+    </div>
+  </div>
+  <div class="shelf" id="shelf"><p id="tab"></p></div>
+</div></section>
+</main>
+<footer class="end"><div class="wrap"><span>© 2026 Khush Pachghare</span><span>Bhopal, India</span><span>No cookies, no tracking.</span><a href="https://github.com/Khushnp">GitHub</a><a href="https://www.linkedin.com/in/khush-pachghare/">LinkedIn</a></div></footer>
+
+<script>
+(() => {
+/* rules:start */
+const PEOPLE = ['Anna', 'Marco', 'Sofia', 'Tom'], DAYS = ['Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+const CANT = [[], [], [0, 2], [1]]; // days each person can’t work
+const START = [['E','E','L','',''], ['L','','E','','L'], ['','L','','E','E'], ['','','','L','']];
+const EXAMPLES = [[{p:0,d:2},{p:1,d:2}], [{p:0,d:1},{p:1,d:4}]];
+// May these two people trade these two shifts? A shift keeps its day and changes owner.
+// Each rule is checked for both people before the next rule.
+function check(rota, a, b){
+  const next = rota.map(r => [...r]), gets = [{who: a.p, day: b.d, from: b}, {who: b.p, day: a.d, from: a}];
+  gets.forEach(g => { g.type = rota[g.from.p][g.from.d]; next[g.from.p][g.from.d] = ''; });
+  const no = (rule, g, day, ring, ghost) => ({ok: false, rule, who: g.who, day, ring, ghost});
+  const here = g => ({p: g.who, d: g.day}), shadow = g => ({p: g.who, d: g.day, type: g.type});
+  for (const g of gets) if (CANT[g.who].includes(g.day)) return no('off', g, g.day, [here(g), g.from], shadow(g));
+  for (const g of gets) if (next[g.who][g.day]) return no('busy', g, g.day, [here(g), g.from], null);
+  for (const g of gets) {
+    const late = g.type === 'L' ? g.day : g.day - 1; // the evening before a possible early start
+    if (next[g.who][g.type === 'L' ? late + 1 : late] === (g.type === 'L' ? 'E' : 'L')) return no('rest', g, late, [{p: g.who, d: late}, {p: g.who, d: late + 1}], shadow(g));
+  }
+  gets.forEach(g => { next[g.who][g.day] = g.type; });
+  return {ok: true, rota: next};
+}
+const why = r => ({off: `${PEOPLE[r.who]} can’t work on ${DAYS[r.day]}.`, busy: `${PEOPLE[r.who]} already works on ${DAYS[r.day]}.`,
+  rest: `${PEOPLE[r.who]} would finish at 22:00 on ${DAYS[r.day]} and start at 8:00 on ${DAYS[r.day + 1]}. That’s 10 hours of rest, and the minimum in the EU and UK is 11.`})[r.rule];
+/* rules:end */
+
+/* match:start */
+const WEEKEND = ['Friday', 'Saturday', 'Sunday'], TILL = 4, OURS = 0; // the hour at which a day ends: 4:00 in the till, midnight in our report
+const SALES = [ // what, calendar day, time, cents
+  ['Food', 0, '13:10', 21200], ['Food', 0, '19:40', 31800], ['Coffee', 0, '14:00', 3600], ['Coffee', 0, '20:30', 4850],
+  ['Drinks', 0, '18:20', 4200], ['Drinks', 0, '21:05', 6600], ['Drinks', 1, '00:40', 1850],
+  ['Drinks', 1, '19:15', 5400], ['Drinks', 1, '22:30', 7150], ['Drinks', 2, '00:55', 2400],
+  ['Drinks', 2, '17:45', 3800], ['Drinks', 2, '20:10', 4550], ['Drinks', 3, '00:20', 1200]
+].map(([kind, day, at, cents]) => ({kind, day, at, cents}));
+const countedOn = (sale, ends) => +sale.at.slice(0, 2) < ends ? sale.day - 1 : sale.day;
+const total = (kind, day, ends) => SALES.filter(s => s.kind === kind && countedOn(s, ends) === day).reduce((n, s) => n + s.cents, 0);
+const money = cents => (cents / 100).toFixed(2);
+const EVENING = SALES.filter(s => s.kind === 'Drinks' && countedOn(s, TILL) === 0); // the three drinks sales of Friday evening
+// One pick moves the demo on, or says why not. Never changes the state it is given.
+function move(S, pick){
+  const wrong = {...S, no: pick};
+  if (S.step === 'find') return total(pick, 0, TILL) !== total(pick, 0, OURS) ? {step: 'cause'} : wrong;
+  if (S.step === 'cause') return countedOn(EVENING[pick], OURS) !== 0 ? {step: 'choose'} : wrong;
+  if (S.step === 'choose' && pick === 'hand') return {step: 'hand'};
+  return {step: S.step === 'done' ? 'find' : 'done'};
+}
+// The three lines of each state: [name, middle, right], what a pick sends, and whether the two numbers agree.
+function rows(S){
+  const pair = (name, a, b, more) => ({cells: [name, money(a), money(b)], same: a === b, ...more});
+  if (S.step === 'find') return ['Food', 'Drinks', 'Coffee'].map(k => pair(k, total(k, 0, TILL), total(k, 0, OURS), {pick: k}));
+  const sale = (s, i) => ({cells: [`${WEEKEND[s.day]} ${s.at}`, money(s.cents), WEEKEND[countedOn(s, OURS)]], pick: i});
+  if (S.step === 'cause') return EVENING.map(sale);
+  if (S.step === 'choose') return [{...sale(EVENING[2]), pick: null}, {cells: [`Change Friday’s number to ${money(total('Drinks', 0, TILL))}`], pick: 'hand'}, {cells: [`Fix the rule: our day ends at ${TILL}:00 too`], pick: 'rule'}];
+  return [0, 1, 2].map(d => pair(WEEKEND[d], total('Drinks', d, TILL), S.step === 'hand' && d ? total('Drinks', d, OURS) : total('Drinks', d, TILL)));
+}
+const HEADS = {find: ['Friday', 'EPOS', 'Our report'], cause: ['Drinks sold', 'Amount', 'Counted on'], hand: ['Drinks', 'EPOS', 'Our report']};
+HEADS.choose = HEADS.cause; HEADS.done = HEADS.hand;
+function words(S){
+  const short = money(total('Drinks', 0, TILL) - total('Drinks', 0, OURS)), known = S.no !== undefined;
+  return {
+    find: known ? `<strong>Not this one.</strong> ${S.no} is ${money(total(S.no, 0, TILL))} in both reports.` : 'Two reports for the same day. Pick the line that doesn’t match.',
+    cause: known ? '<strong>Not this one.</strong> We counted it on Friday, so it isn’t missing.' : `<strong>Right.</strong> Our drinks are ${short} short. Which sale did we not count on Friday?`,
+    choose: `<strong>Found it.</strong> The till’s day ends at ${TILL}:00 in the morning, so this sale belongs to Friday. Our day ended at midnight. What would you do?`,
+    hand: '<strong>Friday matches now.</strong> But the rule is still wrong, so Saturday and Sunday don’t match.',
+    done: '<strong class="yes">Fixed.</strong> The cause is gone, so the next days match too.'
+  }[S.step];
+}
+/* match:end */
+
+/* hours:start */
+const PLACES = [['Me, in Bhopal', 'Asia/Kolkata'], ['London', 'Europe/London'], ['New York', 'America/New_York'], ['San Francisco', 'America/Los_Angeles']];
+function localMin(date, zone){ // minutes since midnight there
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', {hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: zone}).formatToParts(date).map(x => [x.type, +x.value]));
+  return p.hour * 60 + p.minute;
+}
+function talkWindow(now, zone){ // 7 to 11 PM in India is 13:30 to 17:30 UTC all year
+  const utc = h => new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), h, 30));
+  return {from: localMin(utc(13), zone), to: localMin(utc(17), zone)};
+}
+function fmtRange(from, to){
+  const half = m => m < 720 ? 'AM' : 'PM', time = m => (Math.floor(m / 60) % 12 || 12) + (m % 60 ? ':' + String(m % 60).padStart(2, '0') : '');
+  return `${time(from)}${half(from) === half(to) ? '' : ' ' + half(from)} to ${time(to)} ${half(to)}`;
+}
+function segments(from, to){ // [left, width] in percent of the day; two parts when it runs past midnight
+  const day = 1440, part = (a, b) => [a / day * 100, (b - a) / day * 100];
+  return from < to ? [part(from, to)] : [part(from, day), part(0, to)].filter(s => s[1]);
+}
+function hourRows(now, zone){
+  const rows = PLACES.map(([label, z]) => ({label, ...talkWindow(now, z)}));
+  let you = null; try { if (zone) you = talkWindow(now, zone); } catch {}
+  if (you && !rows.some(r => r.from === you.from && r.to === you.to)) rows.push({label: 'You', ...you});
+  return {rows, you};
+}
+/* hours:end */
+
+const $ = id => document.getElementById(id), all = (s, r = document) => [...r.querySelectorAll(s)];
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const wait = ms => new Promise(r => setTimeout(r, calm ? 0 : ms));
+const once = (el, run, at = .35) => { if (!('IntersectionObserver' in window)) return run(); new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { o.disconnect(); run(); } }, {threshold: at}).observe(el); };
+// Runs once the element is in view and stays there; a jump through the menu only flies past it.
+const settled = (el, run, at) => once(el, () => setTimeout(() => { const r = el.getBoundingClientRect(); r.bottom > 0 && r.top < innerHeight ? run() : settled(el, run, at); }, 900), at);
+const off = (el, v) => v ? el.setAttribute('aria-disabled', 'true') : el.removeAttribute('aria-disabled');
+const shake = el => calm || el.animate([0, -6, 6, 0].map(x => ({transform: `translateX(${x}px)`})), {duration: 300});
+const see = el => el.scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'nearest'});
+// One key press, one action: a held Enter does not press a button or a link again.
+addEventListener('keydown', e => { if (e.repeat && e.key === 'Enter' && e.target.closest('a,button,input,summary')) e.preventDefault(); });
+// Moves a small label from one element to another inside a box.
+async function travel(label, box, from, to, lift = 34, ms = 720){
+  if (calm) return;
+  const a = box.getBoundingClientRect(), spot = el => { const b = el.getBoundingClientRect(); return {x: Math.max(0, Math.min(a.width - label.offsetWidth, b.left - a.left + b.width/2 - label.offsetWidth/2)), y: b.top - a.top + b.height/2 - label.offsetHeight/2}; };
+  const p = spot(from), q = spot(to), t = c => `translate(${c.x}px,${c.y}px)`, mid = {x: (p.x+q.x)/2, y: (p.y+q.y)/2 - lift};
+  await label.animate([{transform: t(p)+' scale(.7)', opacity: 0}, {transform: t(p), opacity: 1, offset: .14}, {transform: t(mid), opacity: 1, offset: .52}, {transform: t(q), opacity: 1, offset: .9}, {transform: t(q)+' scale(.8)', opacity: 0}], {duration: ms, easing: 'cubic-bezier(.45,.05,.3,1)'}).finished;
+}
+
+/* Coffee app */
+const items = [{id:1,name:'Espresso',stock:9,art:'espresso'},{id:2,name:'Flat white',stock:6,art:'white'},{id:3,name:'Cold brew',stock:1,art:'brew'}];
+const orders = [], drunk = [];
+let nextId = 1, qty = 1, busy = false, touched = false, refused = false, by = ''; // by: who asked for the running order
+const waiting = new Map(); // presses that wait for the running order: one for each control, in the order they came
+const steam = (x, y) => `<path class="steam" d="M${x} ${y}c-5-6 5-9 0-16" fill="none" stroke-width="3" stroke-linecap="round"/><path class="steam b" d="M${x+13} ${y}c-5-6 5-9 0-16" fill="none" stroke-width="3" stroke-linecap="round"/>`;
+const K = '#17203D', art = {
+ espresso:`<svg class="cup" viewBox="6 0 84 84">${steam(40,46)}<path d="M62 61h4a6 6 0 0 1 0 12h-6" fill="none" stroke="${K}" stroke-width="2.5"/><path d="M32 57h32v5c0 9-6 15-16 15s-16-6-16-15z" fill="#fff" stroke="${K}" stroke-width="2.5"/><ellipse cx="48" cy="57" rx="16" ry="4" fill="#2A160C" stroke="${K}" stroke-width="2.5"/><path d="M36 58q12 4 24 0" fill="none" stroke="#C98A4B" stroke-width="2.2" stroke-linecap="round"/><path d="M22 79h52" stroke="${K}" stroke-width="5" stroke-linecap="round"/></svg>`,
+ white:`<svg class="cup" viewBox="0 0 76 84">${steam(28,34)}<path d="M57 50h6a8 8 0 0 1 0 17h-8" fill="none" stroke="${K}" stroke-width="2.5"/><path d="M12 43h47v13c0 13-9 21-23.5 21S12 69 12 56z" fill="#fff" stroke="${K}" stroke-width="2.5"/><ellipse cx="35.5" cy="44" rx="23.5" ry="5" fill="#A56A3C" stroke="${K}" stroke-width="2.5"/><path d="M29 44q6.5-4 13 0-6.5 4-13 0z" fill="#FBEBD6"/><path d="M5 79h62" stroke="${K}" stroke-width="5" stroke-linecap="round"/></svg>`,
+ brew:`<svg class="cup" viewBox="0 0 60 84"><path d="M35 32L42 4" stroke="#C2261D" stroke-width="4" stroke-linecap="round"/><path d="M12 20h36l-4 62H16z" fill="#fff" opacity=".6"/><path d="M13.5 32h33L43 80H17z" fill="#43261A"/><rect x="18" y="35" width="12" height="12" rx="2" fill="#fff" opacity=".5" transform="rotate(-10 24 41)"/><rect x="31" y="42" width="11" height="11" rx="2" fill="#fff" opacity=".4" transform="rotate(14 36 47)"/><path d="M12 20h36l-4 62H16z" fill="none" stroke="${K}" stroke-width="2.5" stroke-linejoin="round"/></svg>`
+};
+function draw(readId, newId, rivalId){
+  items.forEach(it => document.querySelector(`[data-left="${it.id}"]`).textContent = it.stock ? it.stock + ' left' : 'Sold out');
+  $('items').innerHTML = items.map(it => `<tr data-item="${it.id}" class="${it.id === readId ? 'read' : ''}"><td>${it.name}</td><td>${it.stock}</td></tr>`).join('');
+  const last = orders.slice(-2).reverse();
+  $('orders').innerHTML = last.length ? last.map(o => `<tr class="${o.id === newId ? 'wrote' : o.id === rivalId ? 'rival' : ''}"><td>${o.id}</td><td>${o.name}</td><td>${o.qty}</td></tr>`).join('') : '<tr><td colspan="3" style="text-align:left">No orders yet</td></tr>';
+  if (last.length < 2) $('orders').insertAdjacentHTML('beforeend', '<tr class="gap" aria-hidden="true"><td colspan="3">&nbsp;</td></tr>');
+}
+draw();
+const lines = [...$('code').children], ticket = $('ticket');
+const mark = (n, bad) => lines.forEach((l, i) => { l.classList.toggle('on', i === n && !bad); l.classList.toggle('bad', i === n && !!bad); });
+const say = (t, no) => { $('status').textContent = t; $('status').classList.toggle('no', !!no); };
+const setQty = n => { qty = Math.min(5, Math.max(1, n)); $('qty').textContent = qty; };
+const pick = id => { document.querySelector(`[name=drink][value="${id}"]`).checked = true; };
+const picked = () => +new FormData($('form')).get('drink');
+const send = (text, from, to, kind = '') => { ticket.textContent = text; ticket.className = 'ticket ' + kind; return travel(ticket, $('app'), from, to); };
+const rowOf = id => document.querySelector(`[data-item="${id}"]`);
+function serve(it, n){
+  const box = $('cups'), img = box.parentElement.querySelector('img'), w = (document.querySelector('.cup')?.clientWidth || 72) + 8;
+  const room = Math.max(1, Math.floor((box.parentElement.clientWidth - img.clientWidth * .9) / w));
+  for (let i = 0; i < n; i++) drunk.push(it.art);
+  for (let i = 0; i < Math.min(n, room); i++) { const d = document.createElement('div'); d.innerHTML = art[it.art]; const c = d.firstChild; c.classList.add('new'); c.style.animationDelay = i * 110 + 'ms'; box.append(c); }
+  while (box.children.length > room) box.firstChild.remove();
+  all('.cup', $('shelf')).forEach(c => c.remove());
+  $('shelf').insertAdjacentHTML('afterbegin', drunk.slice(-5).map(a => art[a]).join(''));
+  $('tab').textContent = touched ? `${drunk.length} drink${drunk.length > 1 ? 's' : ''} on my desk so far. The next one is on me.` : 'The next one is on me.';
+}
+async function place(id, n, rival){
+  if (busy) return; busy = true; [$('order'), $('race')].forEach(b => off(b, true));
+  const it = items.find(x => x.id === id), low = it.name.toLowerCase();
+  const no = async (line, text) => { refused = true; mark(line, true); await wait(480); await send('409', lines[line], $('status'), 'no'); say(text, true); };
+  say(rival ? 'You and someone else both want the last cold brew.' : by === 'opening' ? 'My order first, so you can see how it works.' : 'Sending your order to the API.');
+  await send('POST', $('order'), lines[0]); mark(2); await wait(240);
+  mark(3); await send('Any left?', lines[3], rowOf(id)); draw(id); await wait(300);
+  mark(6); await wait(220); mark(7); await wait(420);
+  if (it.stock < n) { await no(15, it.stock ? `Only ${it.stock} ${low} left, so the API said no. Nothing was saved.` : `${it.name} is sold out, so the API said no. Nothing was saved.`); draw(); }
+  else {
+    if (rival) {
+      say('One is left, so yours passes the check. Then the other person’s order is saved first.');
+      await send('Other order', $('items'), $('orders'), 'no');
+      it.stock = 0; const r = {id: nextId++, name: it.name, qty: 1}; orders.push(r); draw(null, null, r.id); await wait(1500);
+    }
+    mark(9); await wait(240); mark(10); await send('Save', lines[10], $('orders'));
+    if (rival) { // the save fails, so the item is read and checked once more
+      mark(11, true); await wait(650);
+      mark(12); await send('Any left?', lines[12], rowOf(id)); draw(id); await wait(300);
+      mark(7, true); await wait(420); await no(15, 'The stock changed, so the API looked again: none left. The last one was not sold twice.'); draw();
+    } else {
+      it.stock -= n; const o = {id: nextId++, name: it.name, qty: n}; orders.push(o); draw(null, o.id); await wait(280);
+      mark(13); await send('201', lines[13], $('status'), 'ok');
+      serve(it, n);
+      if (!calm) [$('app'), $('desk')].forEach(e => e.animate([{transform:'none'},{transform:'translateY(4px)'},{transform:'none'}], {duration: 230, delay: 330}));
+      say(`Order ${o.id} is saved. ${n > 1 ? 'They’re' : 'It’s'} on my desk, thank you!` + (touched && !refused && items[2].stock === 1 ? ' Now try 2 cold brews.' : ''));
+    }
+  }
+  await wait(450); mark(-1); busy = false; [$('order'), $('race')].forEach(b => off(b, false));
+  const [run] = waiting.values(); if (run) run();
+}
+// A press while another control’s order is running waits for its turn. The same control twice is one order.
+const ask = (who, f) => { touched = true; const run = () => { waiting.delete(who); by = who; f(); }; if (!busy) run(); else if (who !== by && !waiting.has(who)) waiting.set(who, run); };
+const show = () => $('app').scrollIntoView({behavior: calm ? 'auto' : 'smooth', block: 'nearest'});
+$('less').onclick = () => { touched = true; setQty(qty - 1); };
+$('more').onclick = () => { touched = true; setQty(qty + 1); };
+$('menu').onchange = () => { touched = true; };
+$('form').onsubmit = e => { e.preventDefault(); const id = picked(), n = qty; ask('order', () => place(id, n)); };
+$('try').onclick = () => { show(); ask('try', () => { pick(1); setQty(1); place(1, 1); }); };
+$('race').onclick = () => ask('race', () => { pick(3); setQty(1); items[2].stock = 1; draw(); place(3, 1, true); });
+if (calm) serve(items[0], 1);
+else setTimeout(() => settled($('menu'), async () => { if (touched || busy) return; by = 'opening'; await place(1, 1); if (!touched) say('That’s my espresso. Now it’s your turn.'); }, .6), 1200);
+
+/* Sales check: the rules above decide, this only draws */
+{ const list = $('fix-rows'), next = $('fix-go');
+  let S = {step: 'find'}, drawn = '', since = -1e9;
+  const line = (r, head) => {
+    const kind = r.same === undefined ? '' : r.pick !== undefined ? '' : r.same ? ' ok' : ' look', end = kind ? `<span class="hide">, ${r.same ? 'matches' : 'doesn’t match'}</span>` : '';
+    const inside = `<b>${r.cells[0]}</b>` + r.cells.slice(1).map((c, i) => `<span><span class="hide">, ${head[i + 1]} </span>${c}${i ? end : ''}</span>`).join('');
+    return r.pick === undefined || r.pick === null ? `<li><div class="ln${r.pick === null ? ' look' : kind}">${inside}</div></li>` : `<li><button type="button" class="ln${r.cells[1] ? '' : ' one'}">${inside}</button></li>`;
+  };
+  // The lines are drawn again only for a new step, so after a wrong pick the focus stays where it is.
+  function render(){
+    $('fix-say').textContent = ''; $('fix-say').innerHTML = words(S);
+    if (S.step === drawn) return; $('fix').dataset.step = drawn = S.step;
+    const n = ['find', 'cause', 'choose'].indexOf(S.step) + 1;
+    $('fix-head').innerHTML = HEADS[S.step].map(h => `<span>${h}</span>`).join('');
+    list.innerHTML = rows(S).map(r => line(r, HEADS[S.step])).join('');
+    $('fix-step').textContent = 'Made-up sales' + (n ? `. Step ${n} of 3` : '');
+    next.hidden = !!n; next.textContent = S.step === 'hand' ? 'Fix the rule' : 'Start again';
+  }
+  function choose(e, pick, from){
+    if (e.detail > 1 || performance.now() - since < 300) return; // the second click of a double click
+    const old = S.step, top = from && from.getBoundingClientRect().top; S = move(S, pick); render();
+    if (S.step === old) return shake(from);
+    since = performance.now(); (list.querySelector('button') || next).focus({preventScroll: true}); see($('fix-say'));
+    if (calm) return;
+    // The new lines open out of the line that was picked; after the button, only the numbers change.
+    all('.ln.ok b', list).forEach((b, i) => b.animate([{opacity: 0, transform: 'translateX(-10px)'}, {opacity: 1, transform: 'none'}], {duration: 320, delay: 160 + i * 130, fill: 'backwards', easing: 'cubic-bezier(.2,.9,.25,1)'}));
+    all('.ln', list).forEach((l, i) => from ? l.animate([{transform: `translateY(${top - l.getBoundingClientRect().top}px)`, opacity: i ? 0 : 1}, {transform: 'none', opacity: 1}], {duration: 420, delay: i * 50, fill: 'backwards', easing: 'cubic-bezier(.2,.9,.25,1)'})
+      : l.animate([{opacity: .35}, {opacity: 1}], {duration: 360, delay: i * 90, fill: 'backwards'}));
+  }
+  list.onclick = e => { const b = e.target.closest('button.ln'); if (b) choose(e, rows(S)[all('.ln', list).indexOf(b)].pick, b); };
+  next.onclick = e => choose(e);
+  render();
+}
+
+/* Shift planner */
+{ const deck = $('deck'), card = deck.querySelector('.rota-card'), body = $('rota'), cells = all('td', body), mgr = $('mgr');
+  const same = (x, p, d) => !!x && x.p === p && x.d === d, type = x => S.rota[x.p][x.d] === 'E' ? 'early' : 'late';
+  const name = x => `${PEOPLE[x.p]}, ${DAYS[x.d]} ${type(x)}`, chip = x => body.querySelector(`[data-p="${x.p}"][data-d="${x.d}"] .sh`);
+  const face = {E: body.querySelector('.sh.e').innerHTML, L: body.querySelector('.sh.l').innerHTML, '': body.querySelector('.none').outerHTML};
+  const fresh = (rota = START.map(r => [...r])) => ({rota, sel: null, pending: null, verdict: null, said: '', busy: false});
+  const TIME = {E: '8:00 to 14:00', L: '16:00 to 22:00'};
+  let S = fresh(), later = null, touchedPlan = false;
+  // The only writer of the rota, the message and the manager’s card.
+  function render(){
+    const {rota, sel, pending, verdict, busy} = S, trade = pending || verdict;
+    all('.refused,.pill', body).forEach(x => x.remove());
+    cells.forEach(td => {
+      const p = +td.dataset.p, d = +td.dataset.d, t = rota[p][d], at = x => same(x, p, d);
+      if (!td.classList.contains('cant') && td.dataset.now !== t) {
+        td.dataset.now = t;
+        td.innerHTML = t ? `<button type="button" class="sh ${t.toLowerCase()}" aria-label="${name({p, d})}, ${TIME[t]}">${face[t]}</button>` : face[''];
+      }
+      const b = t && td.firstElementChild;
+      if (b) { b.setAttribute('aria-pressed', at(sel)); off(b, !!pending || busy); b.classList.toggle('trade', !!trade && (at(trade.a) || at(trade.b))); }
+      td.classList.toggle('clash', !!verdict && verdict.ring.some(at));
+      if (verdict && at(verdict.ghost)) {
+        td.insertAdjacentHTML('beforeend', `<span class="refused" aria-hidden="true">${face[verdict.ghost.type]}</span>`);
+        if (verdict.rule === 'off') td.lastElementChild.querySelector('small').innerHTML = td.firstElementChild.innerHTML; // Can’t work
+      }
+      if (verdict && verdict.rule === 'rest' && at(verdict.ring[0])) td.insertAdjacentHTML('beforeend', '<span class="pill" aria-hidden="true">10 h<span class="long"> rest</span></span>');
+    });
+    body.classList.toggle('locked', !!pending);
+    write(verdict ? `<strong class="no">Not allowed.</strong> ${why(verdict)}${verdict.tip ? '<span>Now pick two shifts yourself, or try one that works.</span>' : ''}`
+      : pending ? '<strong>Allowed by the rules.</strong> Waiting for the manager. This sample takes one swap at a time.'
+      : sel ? `${name(sel)}. Now pick a shift of another person.` : S.said || 'Pick a shift, then a shift of another person.');
+    mgr.classList.toggle('due', !!pending); $('mgr-foot').hidden = !pending;
+    $('mgr-text').textContent = pending ? `Manager: ${PEOPLE[pending.a.p]} takes ${DAYS[pending.b.d]} ${type(pending.b)}, ${PEOPLE[pending.b.p]} takes ${DAYS[pending.a.d]} ${type(pending.a)}.` : 'If the rules allow a swap, the manager decides here.';
+  }
+  let last = '';
+  const write = html => { if (html !== last) $('plan-say').innerHTML = last = html; };
+  function offer(a, b, tip){
+    const r = check(S.rota, a, b);
+    S = {...fresh(S.rota), pending: r.ok ? {a, b, next: r.rota} : null, verdict: r.ok ? null : {...r, a, b, tip}};
+    render();
+    if (calm || r.ok) return;
+    // The refused shift moves to where it would have landed, or the two shifts bump.
+    if (!r.ghost) return r.ring.forEach(x => shake(chip(x)));
+    const to = body.querySelector('.refused'), from = chip(same(r.ghost, a.p, b.d) ? b : a), dy = from.getBoundingClientRect().top - to.getBoundingClientRect().top;
+    to.animate([{transform: `translateY(${dy}px)`}, {transform: 'none'}], {duration: 520, easing: 'cubic-bezier(.45,.05,.3,1)'});
+  }
+  function tap(x, byKeys){
+    if (S.busy) return;
+    if (S.pending) { last = ''; $('plan-say').textContent = ''; render(); shake(mgr); return see(mgr); } // say it again
+    const from = S.sel;
+    if (!from || from.p === x.p) { S = {...fresh(S.rota), sel: same(from, x.p, x.d) ? null : x}; return render(); }
+    offer(from, x);
+    if (S.pending && byKeys) $('approve').focus(); else see(S.pending ? mgr : $('plan-say'));
+  }
+  // Each shift keeps its day, so it moves up or down its own column. The curve lets the two pass each other.
+  async function cross(a, b){
+    const box = deck.getBoundingClientRect(), trips = [{from: a, to: {p: b.p, d: a.d}}, {from: b, to: {p: a.p, d: b.d}}].map(t => ({to: t.to, copy: chip(t.from).cloneNode(true), r: chip(t.from).getBoundingClientRect()}));
+    render();
+    await Promise.all(trips.map(async ({to, copy, r}) => {
+      const f = document.createElement('div'), land = chip(to), dy = land.getBoundingClientRect().top - r.top, bow = Math.max(34, r.width * .54) * -Math.sign(dy);
+      f.className = copy.className.replace('trade', 'flying'); f.innerHTML = copy.innerHTML; f.setAttribute('aria-hidden', 'true'); f.style.cssText = `left:0;top:0;width:${r.width}px;height:${r.height}px`;
+      const step = i => { const k = i / 14, s = Math.sin(Math.PI * k), x = Math.max(0, Math.min(box.width - r.width, r.left - box.left + bow * s)); return {transform: `translate(${x}px,${r.top - box.top + dy * k}px) scale(${1 + .08 * s})`}; };
+      deck.append(f); land.classList.add('landing');
+      await f.animate(Array.from({length: 15}, (_, i) => step(i)), {duration: 900, easing: 'cubic-bezier(.45,.05,.3,1)'}).finished;
+      land.classList.remove('landing'); f.remove();
+    }));
+  }
+  async function decide(yes){
+    const deal = S.pending; if (!deal) return;
+    const {a, b, next} = deal, focus = () => chip(yes ? {p: a.p, d: b.d} : a).focus({preventScroll: true});
+    S = {...fresh(yes ? next : S.rota), busy: yes && !calm, said: yes ? '<strong class="yes">Approved.</strong> The rota is updated.' : '<strong>Declined.</strong> The rota stays as it was.'};
+    if (!S.busy) { render(); return focus(); }
+    const done = cross(a, b); focus(); await done;
+    S.busy = false; render();
+    if (later) { const f = later; later = null; f(); }
+  }
+  const reset = () => { S = fresh(); render(); }, example = i => { reset(); offer(...EXAMPLES[i], i === 1); };
+  const soon = f => S.busy ? later = f : f(); // a click during the crossing runs right after it
+  body.onclick = e => {
+    const b = e.target.closest('.sh'); if (!b || e.detail > 1) return; // the second click of a double click
+    const {p, d} = b.parentElement.dataset; tap({p: +p, d: +d}, e.detail === 0);
+  };
+  $('ex-yes').onclick = () => soon(() => { example(0); see(mgr); }); $('ex-no').onclick = () => soon(() => example(1)); $('reset').onclick = () => soon(reset);
+  $('approve').onclick = () => decide(true); $('decline').onclick = () => decide(false);
+  render();
+  ['click', 'keydown', 'focusin'].forEach(k => deck.addEventListener(k, () => { touchedPlan = true; }));
+  if (!calm) settled(card, () => { if (!touchedPlan) example(1); }, .8);
+}
+
+/* Invoice reader */
+{ const inv = $('inv'), rec = Object.fromEntries(all('[data-r]', inv).map(d => [d.dataset.r, d])), scan = inv.querySelector('.scan'), paper = inv.querySelector('.paper');
+  const src = k => inv.querySelector(`[data-k="${k}"]`), iso = t => { const [d, m, y] = t.split(' '); return `${y}-${String('JanFebMarAprMayJunJulAugSepOctNovDec'.indexOf(m) / 3 + 1).padStart(2, '0')}-${d.padStart(2, '0')}`; };
+  let on = false;
+  async function read(){
+    if (on) return; on = true; off($('read'), true);
+    const nums = all('[data-line]', inv), sum = nums.reduce((s, d) => s + Number(d.textContent), 0).toFixed(2);
+    const out = {supplier: src('supplier').textContent, number: src('number').textContent, date: iso(src('date').textContent), lines: nums.length + ' items', total: src('total').textContent};
+    if (!calm) Object.values(rec).forEach(d => d.classList.add('blank'));
+    $('inv-says').textContent = 'Reading the invoice.';
+    if (!calm) scan.animate([{transform: 'translateY(-46px)', opacity: 1}, {transform: `translateY(${paper.clientHeight}px)`, opacity: 1}], {duration: 2300, easing: 'linear'});
+    for (const k of Object.keys(out)) {
+      const f = document.createElement('span'); f.className = 'fly'; f.setAttribute('aria-hidden', 'true'); f.textContent = out[k]; inv.append(f);
+      await travel(f, inv, k === 'lines' ? nums[1] : src(k), rec[k], 18, 560); f.remove();
+      rec[k].textContent = out[k]; rec[k].classList.remove('blank');
+    }
+    $('inv-says').textContent = sum === out.total ? `Saved. The lines add up to ${sum}.` : `The lines add up to ${sum}, not ${out.total}.`;
+    $('read').textContent = 'Read it again'; on = false; off($('read'), false);
+  }
+  $('read').onclick = read; if (!calm) once(inv, read, .5);
+}
+
+/* Baton */
+{ const reply = $('reply'), allow = $('allow'), deny = $('deny'), again = $('again'); let open = true;
+  const set = (o, t) => { open = o; reply.textContent = t; off(allow, !o); off(deny, !o); again.hidden = o && again.hidden; off(again, o); };
+  allow.onclick = () => open && set(false, 'Allowed. Carrying on'); deny.onclick = () => open && set(false, 'Denied. Finding another way');
+  again.onclick = () => { if (!open) set(true, 'Wants to install a package'); };
+  $('swap').onclick = () => { $('acct').textContent = $('acct').textContent[0] === 'P' ? 'Studio account' : 'Personal account'; };
+}
+if (!calm) all('[data-play]').forEach(s => { s.classList.add('wait'); once(s, () => { s.classList.replace('wait', 'play'); }); });
+
+/* Layers: the one nearest the middle of the window is lifted out */
+{ const li = [...$('floor').children], slabs = all('.slab', $('iso')).reverse(); let cur = -1, hold = false, queued = false;
+  const set = n => { if (n === cur) return; cur = n; [li, slabs].forEach(x => x.forEach((l, i) => l.classList.toggle('on', i === n))); };
+  const near = () => { queued = false; if (hold) return; const m = innerHeight * .5; let best = 0, d = 1e9; li.forEach((l, i) => { const r = l.getBoundingClientRect(), x = Math.abs(r.top + r.height / 2 - m); if (x < d) { d = x; best = i; } }); set(best); };
+  addEventListener('scroll', () => { hold = false; if (!queued) { queued = true; requestAnimationFrame(near); } }, {passive: true});
+  li.forEach((l, i) => { l.onpointerenter = e => { if (e.pointerType === 'mouse') { hold = true; set(i); } }; }); near();
+}
+
+/* AI team */
+{ const flow = $('flow'), li = [...flow.children], p = document.createElement('div'); p.className = 'pass'; p.setAttribute('aria-hidden', 'true'); flow.append(p); let on = false;
+  const dot = n => { const r = li[n].getBoundingClientRect(); return {getBoundingClientRect: () => ({left: r.left, top: r.top, width: 29, height: 29})}; };
+  const go = async (a, b, text, kind = '') => { p.textContent = text; p.className = 'pass ' + kind; await travel(p, flow, dot(a), dot(b), kind === 'back' ? 60 : 26, 820); li[b].classList.add('lit'); hand(b, text); };
+  const hand = (n, text) => li.forEach((l, i) => i === n ? l.firstElementChild.dataset.tag = text : l.firstElementChild.removeAttribute('data-tag')); // stacked steps show what arrived beside the name
+  async function run(){
+    if (on) return; on = true; off($('run'), true); hand(-1); li.forEach(l => l.classList.toggle('lit', calm)); $('run-says').textContent = calm ? '' : 'Working.';
+    if (!calm) { li[0].classList.add('lit'); await go(0,1,'Goal'); await go(1,2,'Needs'); await go(2,3,'Design'); await go(3,4,'Code'); li[4].classList.remove('lit'); await go(4,3,'Sent back','back'); await go(3,4,'Fixed'); await go(4,5,'Reviewed'); await go(5,6,'Evidence'); await go(6,7,'Your call?','done'); await wait(900); hand(7, 'Approved'); }
+    $('run-says').textContent = 'Approved, after one correction.'; on = false; off($('run'), false);
+  }
+  $('run').onclick = run; if (calm) li.forEach(l => l.classList.add('lit')); else once(flow, run, .4);
+}
+
+/* Hours: the same four evening hours in other places */
+{ const {rows, you} = hourRows(new Date(), Intl.DateTimeFormat().resolvedOptions().timeZone), part = (s, c) => `<i class="${c}" style="left:${s[0]}%;width:${s[1]}%"></i>`;
+  $('days').innerHTML = rows.map(r => `<li${r.label === 'You' ? ' class="you"' : ''}><span>${r.label}</span><b>${fmtRange(r.from, r.to)}</b><div class="day" aria-hidden="true">${part(segments(540, 1020)[0], 'nine')}${segments(r.from, r.to).map(s => part(s, 'free')).join('')}</div></li>`).join('')
+    + '<li class="axis" aria-hidden="true"><div><span>midnight</span><span class="six">6 am</span><span>noon</span><span class="six">6 pm</span><span>midnight</span></div></li>';
+  if (you && you.from !== rows[0].from) $('when').append(` That’s ${fmtRange(you.from, you.to)} for you.`);
+}
+
+/* Copy the address */
+{ const b = $('copy'), note = $('copied'); let back;
+  b.onclick = async () => {
+    let done = false; try { await navigator.clipboard.writeText($('addr').textContent); done = true; } catch {}
+    clearTimeout(back); note.classList.toggle('hide', done); b.textContent = done ? 'Copied' : 'Copy'; note.textContent = done ? 'Copied' : 'Select the address and copy it.';
+    if (done) back = setTimeout(() => { b.textContent = 'Copy'; note.textContent = ''; }, 2500); else getSelection().selectAllChildren($('addr'));
+  };
+}
+
+/* Phone menu: closes after a choice, a tap outside, Escape, or when the keyboard moves past it */
+{ const m = $('more-links'), shut = () => { m.open = false; };
+  m.onclick = e => { if (e.target.closest('a')) shut(); };
+  m.addEventListener('focusout', e => { if (e.relatedTarget && !m.contains(e.relatedTarget)) shut(); });
+  addEventListener('pointerdown', e => { if (!m.contains(e.target)) shut(); });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && m.open) { shut(); m.firstElementChild.focus(); } });
+}
+
+/* Menu: underline the section in view */
+{ const parts = ['work', 'about', 'skills', 'ai', 'together', 'contact'].map($), links = all('.bar nav a[href^="#"]'); let queued = false;
+  const mark = () => { queued = false;
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2, now = end ? parts.at(-1) : parts.filter(s => s.getBoundingClientRect().top <= innerHeight * .4).at(-1);
+    const hash = now && '#' + (now.id === 'about' ? 'experience' : now.id);
+    links.forEach(a => a.hash === hash ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); };
+  ['scroll', 'resize'].forEach(k => addEventListener(k, () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, {passive: true})); mark();
+}
+})();
+</script>
+</body>
+</html>

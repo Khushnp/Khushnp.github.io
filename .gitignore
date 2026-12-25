@@ -1,0 +1,13 @@
+# Everything is ignored. Only the files listed here may go up.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/index.html
+!/khush.webp
+!/preview.jpg
+!/Khush_Pachghare_Resume.pdf
+!/fonts/
+/fonts/*
+!/fonts/schibsted-grotesk.woff2
+!/fonts/jetbrains-mono.woff2
